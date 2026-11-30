@@ -20,4 +20,4 @@ Para conformidade com o **RGPD** e redução da possibilidade de identificação
 
 ### Anonimização na Origem
 **Descrição:** O questionário foi concetualmente desenhado sem a inclusão de campos de identificação direta (ex.: nome, e-mail, NIF, IP) ou indireta (ex.: data exata de nascimento, morada completa).<br>
-**Processamento *Post-hoc*:** Não aplicável. Dado a não ter sido recolhido qualquer tipo de dado identificativo, os dados brutos são nativamente anónimos.
+**Processamento *Post-hoc*:** Não aplicável. Dado a não ter sido recolhido qualquer tipo de dado identificativo, os dados brutos são nativamente anónimos.s
