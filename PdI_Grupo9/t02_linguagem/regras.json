@@ -1,0 +1,61 @@
+{
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "conjunto de regras": {
+        "versao": "1.0",
+        "dominio": "BiblioPI",
+        "regras":[
+            {
+                "id":"r1",
+                "nome":"Limite de empréstimos",
+                "descricao":"Número máximo de documentos ou livros emprestados",
+                "condicoes":[
+                    {
+                        "condicao":"Número máximo de empréstimos permitidos para cada utilizador",
+                        "parametro": "emprestimos_ativos",
+                        "operador": "<=",
+                        "valor":3,
+                        "unidade":"exemplares",
+                        "parametros":"dias_emprestimo",
+                        "operador": "<=",
+                        "valor":30,
+                        "unidade":"dias"
+
+                    }
+
+                ]
+            }
+            {
+                "id":"r2",
+                "nome":"Limite de renovação",
+                "descricao":"Número máximo de renovações permitidas para cada documento ou livro emprestado",
+                "parametro":"renovacoes_ativas",
+                "operador":"<=",
+                "valor":2,
+                "unidade":"renovações",
+                "parametros":"dias_renovacao",
+                "operador":"<=",
+                "valor":15,
+                "unidade":"dias"
+            }
+            {
+                "id":"r3",
+                "nome":"Tolerância de atraso",
+                "descricao":"Número máximo de dias para a devolução de um documento ou livro emprestado antes de ser considerado em atraso",
+                "parametro":"dias_atraso",
+                "operador":"<=",
+                "valor":5,
+                "unidade":"dias"
+            }
+            {
+                "id":"r4",
+                "nome":"Sessão inativa",
+                "descricao":"Tempo máximo de inatividade permitido para uma sessão do utilizador antes de ser encerrada automaticamente",
+                "parametro":"tempo_inatividade",
+                "operador":"<=",
+                "valor":15,
+                "unidade":"minutos"
+            }   
+        ]
+
+    }
+}

@@ -61,6 +61,7 @@ Encontrei o livro no catálogo.
 8- Tem permissão para deixar a mochila à entrada?
 Por favor, deixe a mochila à entrada.
 
+
 Frases originais:
 
 1.Sintática:
