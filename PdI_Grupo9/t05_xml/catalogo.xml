@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Catálogo Digital BiblioPI - Tarefa T5 -->
+<BiblioPI xmlns="http://ispgaya.pt/pi/bibliopi"
+          xmlns:dc="http://purl.org/dc/elements/1.1/"
+          xmlns:adm="http://ispgaya.pt/pi/bibliopi/adm"
+          xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+          xsi:schemaLocation="http://ispgaya.pt/pi/bibliopi catalogo.xsd">
+
+    <!-- Documento 1: Livro -->
+    <documento id="DOC-0001" tipo="livro">
+        <!-- Metadados -->
+        <dc:title lingua="pt">Introdução à Cibersegurança</dc:title>
+        <dc:creator>Mário Antunes e Baltazar Rodrigues</dc:creator>
+        <dc:subject>Funcionamento da Internet e dos seus principais serviços</dc:subject>
+        <dc:subject>Redes sociais e aspetos relacionados com a segurança dos utilizadores</dc:subject>
+        <dc:subject>Sistema judiciário português e Lei n.o 109/2009</dc:subject>
