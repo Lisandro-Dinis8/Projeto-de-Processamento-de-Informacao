@@ -11,4 +11,4 @@ A nível do termo para a cadeia "A_BIBLIOTECA_DIGITAL_DO_ISPGAYA" que possui 31 
 	- Tabela de códigos sem prefixos repetidos
 	- Cadeia binária completa codificada.
 
-Para 
+Para tal, no comeco 
