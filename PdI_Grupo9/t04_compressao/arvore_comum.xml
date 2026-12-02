@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<arvore_huffman cadeia="A_BIBLIOTECA_DIGITAL_DO_ISPGAYA" total_caracteres="31">
+  <no peso="31">
+    <ramo bit="0">
+      <no peso="13">
+        <ramo bit="0">
+          <no peso="5">
+            <ramo bit="0">
+              <no peso="2">
+                <ramo bit="0">
+                  <folha simbolo="P" peso="1" codigo="0000"/>
+                </ramo>
+                <ramo bit="1">
+                  <folha simbolo="S" peso="1" codigo="0001"/>
+                </ramo>
+              </no>
+            </ramo>
+            <ramo bit="1">
+              <no peso="3">
+                <ramo bit="0">
+                  <folha simbolo="Y" peso="1" codigo="0010"/>
+                </ramo>
+                <ramo bit="1">
+                  <folha simbolo="B" peso="2" codigo="0011"/>
+                </ramo>
+              </no>
+            </ramo>
+          </no>
+        </ramo>
+        <ramo bit="1">
+          <no peso="8">
+            <ramo bit="0">
+              <folha simbolo="_" peso="4" codigo="010"/>
+            </ramo>
+            <ramo bit="1">
+              <no peso="4">
+                <ramo bit="0">
+                  <folha simbolo="D" peso="2" codigo="0110"/>
+                </ramo>
+                <ramo bit="1">
+                  <folha simbolo="G" peso="2" codigo="0111"/>
+                </ramo>
+              </no>
+            </ramo>
+          </no>
+        </ramo>
+      </no>
+    </ramo>
+    <ramo bit="1">
+      <no peso="18">
+        <ramo bit="0">
+          <no peso="8">
+            <ramo bit="0">
+              <no peso="4">
+                <ramo bit="0">
+                  <folha simbolo="L" peso="2" codigo="1000"/>
+                </ramo>
+                <ramo bit="1">
+                  <folha simbolo="O" peso="2" codigo="1001"/>
+                </ramo>
+              </no>
+            </ramo>
+            <ramo bit="1">
+              <no peso="4">
+                <ramo bit="0">
+                  <folha simbolo="T" peso="2" codigo="1010"/>
+                </ramo>
+                <ramo bit="1">
+                  <no peso="2">
+                    <ramo bit="0">
+                      <folha simbolo="C" peso="1" codigo="10110"/>
+                    </ramo>
+                    <ramo bit="1">
+                      <folha simbolo="E" peso="1" codigo="10111"/>
+                    </ramo>
+                  </no>
+                </ramo>
+              </no>
+            </ramo>
+          </no>
+        </ramo>
+        <ramo bit="1">
+          <no peso="10">
+            <ramo bit="0">
+              <folha simbolo="A" peso="5" codigo="110"/>
+            </ramo>
+            <ramo bit="1">
+              <folha simbolo="I" peso="5" codigo="111"/>
+            </ramo>
+          </no>
+        </ramo>
+      </no>
+    </ramo>
+  </no>
+</arvore_huffman>
