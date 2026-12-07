@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- 
+  REPOSITÓRIO DIGITAL BIBLIOPI - ESQUEMA ADMINISTRATIVO (TAREFA T5)
+  Target Namespace: http://ispgaya.pt/pi/bibliopi/adm
+-->
+<xs:schema  xmlns:xs="http://www.w3.org/2001/XMLSchema"
+            targetNamespace="http://ispgaya.pt/pi/bibliopi/adm"
+            xmlns:adm="http://ispgaya.pt/pi/bibliopi/adm"
+            elementFormDefault="qualified">
+
+    <!-- simpleType: Hash SHA-256 com validação por Expressão Regular (Pattern) -->
+    <xs:simpleType name="hashSHA256Type">
+        <xs:restriction base="xs:string">
+            <xs:pattern value="[a-fA- F0-9]"/>
+        </xs:restriction>
+    </xs:simpleType>
+
+    <!-- simpleType: Estado de Conservação Físico/Digital (Enumeração) -->
+    <xs:simpleType name="estadoConservacaoType">
+        <xs:Restriction base="xs:string">
+            <xs:enumeration value="excelente"/>
+            <xs:enumeration value="bom"/>
+            <xs:enumeration value="razoavel"/>
+            <xs:enumeration value="mau"/>
+        </xs:restriction>
+    </xs:simpleType>
+
+    <!-- simpleType: Nivel de Acesso (Enumeração) -->
+    <xs:simpleType name="nivelAcessoType">
+        <xs:restriction base="xs:string">
+            <xs:enumeration value="publico"/>
+            <xs:enumeration value="restrito"/>
+            <xs:enumeration value="confidencial"/>
+        <xs:restriction>
+    </xs:simpleType>
+
+    <!-- Elemento Principal de Gestão Administrativa -->
+    <xs:element name="gestao">
+        <xs:complexType>
+            <xs:sequence>
+                <xs:element name="dataIngresso" type="xs:date"/>
+                <xs:element name="estadoConservacao" type="adm:estadoConservacaoType"/>
+                <xs:element name="nivelAcesso" type="adm:nivelAcessoType" default="publico"/>
+                <xs:element name="hashSHA256" type="adm:hashSHA256Type"/>
+            </xs:sequence>
+        </xs:complexType>
+    </xs:element>
+</xs:schema>

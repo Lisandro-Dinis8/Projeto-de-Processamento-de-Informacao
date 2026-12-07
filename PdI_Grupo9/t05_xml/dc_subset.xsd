@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- 
+  REPOSITÓRIO DIGITAL BIBLIOPI - ESQUEMA DUBLIN CORE (TAREFA T5)
+  Target Namespace: http://purl.org/dc/elements/1.1/
+-->
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema"
+           targetNamespace="http://purl.org/dc/elements/1.1/"
+           xmlns:dc="http://purl.org/dc/elements/1.1/"
+           xmlns:bio="http://ispgaya.pt/pi/bibliopi"
+           elementFormDefault="qualified">
+
+    <xs:import namespace="http://ispgaya.pt/pi/bibliopi" schemaLocation="catalogo.xsd">
+
+    <!-- Título com atributo de língua (xs:simpleContent / xs:extension) -->
+    <xs:element name="title">
+        <xs:complexType>
+            <xs:simpleContent>
+                <xs:extension base="xs:string">
+                    <xs:attribute name="lingua" type="xs:language" use="optional" default="pt">
+                </xs:extension>
+            </xs:simpleContent>
+        </xs:complexType>
+    </xs:element>
+
+    <xs:element name="creator" type="xs:string"/>
+    <xs:element name="subject" type="xs:string"/>
+
+    <!-- Descrição com conteúdo misto (mixed="true") para suportar <termo> -->
+    <xs:element name="description">
+        <xs:compexType mixed="true">
+            <xs:sequence>
+                <xs:element ref="bio:termo" minOccurs="0" maxOccurs="unbounded"/>
+            </xs:sequence>
+        </xs:complexType>
+    </xs:element>
+
+    <xs:element name="date" type="xs:date"/>
+    <xs:element name="language" type="xs:language"/>
+
+</xs:schema>
