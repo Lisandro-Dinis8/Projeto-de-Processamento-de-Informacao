@@ -46,7 +46,7 @@ O Pedro disse ao Rui que o Rui tinha uma multa.
 
 
 5- Infelizmente, o catálogo está outra vez em baixo.
-Ainda bem que o catálogo está outra vez  em baixo.
+Ainda bem que o catálogo está outra vez em baixo.
 
 
 
@@ -64,10 +64,22 @@ Por favor, deixe a mochila à entrada.
 
 Frases originais:
 
-1.Sintática:
-2.Lexical:
-3.Semântica:
-4.Pragmática:
+1.Sintática: O técnico analisou os servidores e base de dados comprometidas da biblioteca.
+-> O técnico analisou servidores intactos e bases de dados que foram comprometidas da biblioteca.
+-> O técnico analisou os servidores comprometidos e as bases de dados intactas da biblioteca.
+-> O técnico analisou os servidores e as bases de dados da biblioteca, que estão ambas comprometidas.
+
+2.Lexical: Há um problema na rede.
+-> Há um problema na rede de pesca.
+-> Há um problema na rede da internet.
+
+3.Semântica: O analista disse ao administrador que ele tinha um vírus no portátil.
+-> O analista disse ao administrador que o analista tinha um vírus no portátil.
+-> O analista disse ao administrador que o administrador tinha um vírus no portátil.
+
+4.Pragmática: Que divertido, o endereço IP da biblioteca está vulnerável!
+-> É preocupante que o endereço IP da biblioteca está vulnerável.
+-> É entusiasmante saber que o endereço IP da biblioteca está vulnerável.
 
 &#x20;
 

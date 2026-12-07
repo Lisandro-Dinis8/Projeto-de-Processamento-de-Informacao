@@ -18,7 +18,7 @@
             <perfil>funcionario</perfil>
             <exception>
                 <perfil>professor</perfil>
-                <perfil>investigador</perfil>
+                <perfil>externo</perfil>
             </exception>
         </perfis_aplicáveis>
     </regra>
@@ -41,7 +41,7 @@
             <perfil>funcionario</perfil>
             <exception>
                 <perfil>professor</perfil>
-                <perfil>investigador</perfil>
+                <perfil>externo</perfil>
             </exception>
         </perfis_aplicáveis>
     </regra>
@@ -56,14 +56,14 @@
             <parametro>multa_ativa</parametro>
             <operador>=</operador>
             <valor>0,30</valor>
-            <unidade>cêntimos</unidade>
+            <unidade>cêntimos/dia</unidade>
         </condicao>
         <acao>permitir_devolucao_com_atraso</acao>
         <perfis_aplicáveis>
             <perfil>aluno</perfil>
             <perfil>professor</perfil>
             <perfil>funcionario</perfil>
-            <perfil>investigador</perfil>
+            <perfil>externo</perfil>
         </perfis_aplicáveis>
     </regra>
     <regra id="r4" nome="Sessão inativa" tipo="restricao" ativa="true">
@@ -79,7 +79,7 @@
             <perfil>aluno</perfil>
             <perfil>professor</perfil>
             <perfil>funcionario</perfil>
-            <perfil>investigador</perfil>
+            <perfil>externo</perfil>
         </perfis_aplicáveis>
     </regra>
 </conjunto_regras>
