@@ -27,6 +27,8 @@ O RDF é a base da Web Semântica, representando a informação através de uma 
 
 **P5 -** Os metadados são definidos como sobredados que permitem descrever, identificar, gerir e recuperar documentos e objetos. Dividem-se em três categorias principais: os metadados descritivos, sendo que estes descreve o conteúdo para análises de pesquisa. Incluem elementos como título, autor, resumo, palavras-chave e datas; os metadados estruturais explicam o funcionamento interno do documento e as suas relações com outros elementos. Os metadados administrativos servem para a gestão do ficheiro, abrangendo aspetos como direitos de autor, licenças, formatos, tamanho, software de criação, entre outros. 
 Quanto às funções das marcas, a estrutura define a organização lógica do documento, como títulos e capítulos, a forma ou apresentação define a forma de como controlamos o aspeto visual do texto, exemplo: negrito ou itálico, e a semântica acrescenta significado ao conteúdo marcado, identificando elementos específicos como autor, data ou local.
+Ao nível da diferença entre a marcação estruturada e não estruturada, a estruturada linguagens como por exemplo SGML, XML e HTML tem de seguir regras formais, permitindo verificar a validade dos documentos e asseguram a segurança no tratamento automático por sistemas. Já a marcação não estruturada é mais focada para documentação .md ou RTF, mais focada para a escrita humana, não garantindo uma interpretação uniforme por parte das máquinas.
+
 
 
 
