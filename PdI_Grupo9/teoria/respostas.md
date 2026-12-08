@@ -1,22 +1,28 @@
 ##### Respostas ao enunciado
 
-**P1 -** Os dados são símbolos ou valores sem contexto. A Informação consiste em dados com contextos e significado (esse número é o ISBN da obra "X" de um autor "Y"). Já o conhecimento consiste em ser uma informação interpretada e ligada a outra, que permite decidir ou agir (saber que a obra é a referência de um tema e que se relaciona com outras).
-O percurso de um documento no BiblioPI passa por quatro processos: registo, codificação, armazenamento e recuperação. Em cada um, os dados vão ganhando significado até se transformarem em informação e, por fim, em conhecimento.
-- **Registo.** Quando uma obra entra na biblioteca digital, recebe um identificador e são-lhe associados metadados descritivos, como o título, o autor, o ano de publicação, o ISBN e o assunto. Neste momento o documento é ainda um conjunto de dados, mas ao ficar associado a um contexto passa a ser informação: sabe-se de que obra se trata e quem a escreveu. O risco deste processo são metadados errados, incompletos ou duplicados, o que torna a obra difícil de encontrar mais tarde.
-- **Codificação.** O conteúdo é convertido para um formato adequado, como PDF/A para texto e imagens, ou XML e JSON para os metadados, e os caracteres são codificados em UTF-8. É também nesta fase que se pode aplicar compressão, sem perdas para texto e metadados e com perdas para imagem, áudio e vídeo. O risco é o mojibake, quando a codificação declarada não corresponde à real e os acentos aparecem trocados, ou a perda irreversível de qualidade se se abusar da compressão com perdas.
-- **Armazenamento.** O documento é guardado no nível de memória que melhor serve o seu padrão de acesso: os metadados em NVMe, os ficheiros ativos em discos HDD com RAID e o arquivo de longo prazo em fita e em cloud. Existem ainda cópias de segurança segundo o plano de backup. O risco é a perda ou corrupção dos dados, por falha de hardware, erro humano ou ransomware, e o RAID sozinho não os evita, porque só protege contra a falha de discos.
-- **Recuperação.** O utilizador procura a obra através de um índice, que associa cada termo aos documentos onde aparece, e o sistema devolve os resultados por ordem de relevância. Quando o utilizador compreende a obra encontrada e a relaciona com outras e com o que procura, a informação transforma-se em conhecimento. O risco é a pesquisa falhar, devolvendo resultados irrelevantes ou deixando de fora obras relevantes, ou então expor dados pessoais, porque os registos de pesquisa revelam os interesses de cada utilizador.
+**P1 -** Os dados são elementos que ainda não foram interpretados. A informação é o resultado desse processamento, ou seja, os dados já contextualizados. No BiblioPI, «978-972-0-12345-6» é um dado, mas saber que se trata do ISBN de um livro do repositório já é informação. O conhecimento surge quando integramos modelos, regras e experiência e conseguimos generalizar a partir da informação que já acumulámos.
+Quanto ao percurso do documento, comecemos pelo registo. Imaginemos um artigo guardado com o título errado: quem o procurar pelo título correto não o vai encontrar. Para evitar o erro logo à entrada, o registo deve ser validado pelo esquema (por exemplo, com campos obrigatórios e listas de escolha). Se falhar, corrige-se o título o mais depressa possível.
+Na codificação, o ficheiro usaria UTF-8, uma norma que converte bytes em letras. Se um texto for escrito numa codificação e lido noutra, acontece o mojibake e os caracteres aparecem trocados, tornando o texto ilegível. Para evitar isto, devemos declarar o UTF-8 em todo o XML e HTML.
+No armazenamento, o documento ficaria num SSD. Se este avariasse, perdíamos o ficheiro. Por isso, convém guardar também uma cópia noutro meio, como uma cloud.
+Na recuperação, o risco é, ao pesquisar esse artigo, aparecerem demasiados resultados irrelevantes, de outros tipos de documentos. A consequência é a pessoa demorar muito a encontrar o que procura. Ajudaria filtrar a pesquisa pelo tipo de documento.
+Em resumo, um título errado logo no registo acaba por afetar a forma como o ficheiro é recuperado.
 
-**P2 -** A linguagem natural é a linguagem que os humanos utilizam. Este tipo de linguagem pode ter algumas ambiguidades que dependem do contexto entre interlocutores.
-
-
-
+**P2 -** A linguagem natural é a forma que todos os seres humanos utilizam para se comunicarem, enquanto que a linguagem estruturada é uma linguagem que segue regras sintáticas e semânticas rigorosas, permitindo uma representação mais precisa e uma interpretação fácil para as máquinas, como para os humanos de forma adequada.
+Estas diferem destes 5 formas: regras, ambiguidade, expressividade, interpretabilidade por máquina e validação. 
+A nível de regras a linguagem natural trata-se de ser implícita, variável e com evolução, enquanto que a estruturada é estável, formal e explícita. A nível da BiblioPI usaria a linguagem estruturada, por esta ser formal, para este caso.
+A nível de ambiguidade a linguagem natural é elevada e produtiva ao comunicar com humanas, enquanto que a estruturada é minimizada ou eliminada por desenho. A nível da BiblioPI usaria a linguagem estruturada para a máquina conseguir tomar as decisões automaticamente.
+Quanto à expressividade a linguagem natural é alta, enquanto que a formal é apenas alta no domínio formal e baixa fora dele, em que neste caso usaria a linguagem formal para o caso da BiblioPi, para o caso das diversas 
+Quanto à interpretabilidade por máquina, a natural está com probabilidade de falha, enquanto que a estruturada faria uma análise automática de um documento, segundo diversas regras, o que faria com que usasse este na Bibliopi.
+Por fim, a validação, a natural é dificil e subjetiva enquanto que a estruturada usa diversas formas para conseguir validar, o que faria com que usasse esta para o caso.
+(FALTA CENAS)
 **P3 -** 
 
 
 
-**P4 -**
-
+**P4 -** O mapa mental é um mapa com foco em conseguir organizar as nossas ideias, ajudando a memorizar e sintetizar visualmente os temas complexos, sendo uma estrutura livre, tendo partida de uma ideia central com diversas variações hierárquicas, recorrendo a palavras-chave em vez de textos longos, recorrendo a diversas cores, entre outros. Tem um rigor baixo-médio, tendo como foco estudantes e equipas.
+O mapa conceptual tem como foco compreender relações complexas entre conceitos e avaliar a aprendizagem. Tem uma estrutura proposicional com liguações explícitas e rotuladas por verbos ligantes para formar proposições claras. Com rigor médio e tem como foco para ensino e análise.
+A ontologia tem como ideia representar conhecimento de forma formal para maquinas, garantindo que os agentes de software usem um vocabulário inequívoco e consigam realizar relações lógicas. É composta por classes, indivíduos, propriedades, axiomas e restrições lógicas, tendo um rigor alto. O respetivo público seria para IA, Web Semântica e cenários de interoperabilidade entre os sistemas.
+O RDF é o modelo de base da Web Semântica, representando a informação através de uma forma específica para formato sujeito-predicado-objeto. O OWL é uma linguagem construída sobre o RDF para criar ricas ontologias, dando diferentes perfis de expressividade e decidibilidade, permitindo especificar restrições lógicas avançadas. O Dublin Core consiste num conjunto organizado e adotado de metadados descritivos, sendo útil para repositórios e bibliotecas digitais. O Schema.org é um vocabulário colaborativo usado para anotar páginas web
 
 
 **P5 -**
@@ -45,5 +51,4 @@ O percurso de um documento no BiblioPI passa por quatro processos: registo, codi
 
 **P11 -**
 
-&#x20; 
 
