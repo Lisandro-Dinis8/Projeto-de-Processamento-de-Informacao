@@ -11,13 +11,13 @@
     <!-- simpleType: Hash SHA-256 com validação por Expressão Regular (Pattern) -->
     <xs:simpleType name="hashSHA256Type">
         <xs:restriction base="xs:string">
-            <xs:pattern value="[a-fA- F0-9]"/>
+            <xs:pattern value="[a-fA-F0-9]{64}"/>
         </xs:restriction>
     </xs:simpleType>
 
     <!-- simpleType: Estado de Conservação Físico/Digital (Enumeração) -->
     <xs:simpleType name="estadoConservacaoType">
-        <xs:Restriction base="xs:string">
+        <xs:restriction base="xs:string">
             <xs:enumeration value="excelente"/>
             <xs:enumeration value="bom"/>
             <xs:enumeration value="razoavel"/>
@@ -31,7 +31,7 @@
             <xs:enumeration value="publico"/>
             <xs:enumeration value="restrito"/>
             <xs:enumeration value="confidencial"/>
-        <xs:restriction>
+        </xs:restriction>
     </xs:simpleType>
 
     <!-- Elemento Principal de Gestão Administrativa -->

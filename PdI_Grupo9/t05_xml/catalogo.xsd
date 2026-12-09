@@ -11,7 +11,7 @@
            elementFormDefault="qualified">
 
     <!-- Importação dos esquemas dos namespaces secundários -->
-    <xs:import namespace="http://purl.org/dc/elements/1.1/" schemaLocation="dc_subset.xsd"/>
+    <xs:import namespace="http://purl.org/dc/elements/1.1/" schemaLocation="./dc_subset.xsd"/>
     <xs:import namespace="http://ispgaya.pt/pi/bibliopi/adm" schemaLocation="adm.xsd"/>
 
     <!-- SIMPLE TYPES NOMEADOS -->

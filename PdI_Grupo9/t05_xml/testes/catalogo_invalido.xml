@@ -1,0 +1,583 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- REPOSITÓRIO DIGITAL BIBLIOPI - TESTE DE VALIDADE XSD (testes/catalogo_invalido.xml) -->
+
+<BiblioPI xmlns="http://ispgaya.pt/pi/bibliopi"
+          xmlns:dc="http://purl.org/dc/elements/1.1/"
+          xmlns:adm="http://ispgaya.pt/pi/bibliopi/adm"
+          xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+          xsi:schemaLocation="http://ispgaya.pt/pi/bibliopi ../catalogo.xsd">
+
+  <!-- SECÇÃO 1: LIVROS (DOC-0001 a DOC-0007) -->
+
+  <!-- DOCUMENTO 01: Livro (ERRO DE VALIDADE 1 - Atributo fixed="Geral" violado) -->
+  <documento id="DOC-0001" tipo="livro" colecao="ArquivoHistorico">
+    <dc:title lingua="pt">Introdução à Cibersegurança</dc:title>
+    <dc:creator>Mário Antunes</dc:creator>
+    <dc:creator>Baltazar Rodrigues</dc:creator>
+    <dc:subject>Cibersegurança</dc:subject>
+    <dc:subject>Proteção de Dados</dc:subject>
+    <dc:description>
+      Manual introdutório focado nos pilares de <termo>cibersegurança</termo> e boas práticas de proteção de redes.
+    </dc:description>
+    <dc:date>2018-01-01</dc:date>
+    <dc:language>pt-PT</dc:language>
+    <detalhesLivro>
+      <isbn>978-972-722-861-4</isbn>
+      <editora>FCA</editora>
+      <numPaginas>250</numPaginas>
+      <cdu>004.056</cdu>
+    </detalhesLivro>
+    <adm:gestao>
+      <adm:dataIngresso>2026-01-10</adm:dataIngresso>
+      <adm:estadoConservacao>bom</adm:estadoConservacao>
+      <adm:nivelAcesso>publico</adm:nivelAcesso>
+      <adm:hashSHA256>e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855</adm:hashSHA256>
+    </adm:gestao>
+    <relacoes>
+      <relacaoRef tipo="complementa">DOC-0006</relacaoRef>
+    </relacoes>
+  </documento>
+
+  <!-- DOCUMENTO 02: Livro (ERRO DE VALIDADE 2 - Violação de maxInclusive="5000" em numPaginas) -->
+  <documento id="DOC-0002" tipo="livro">
+    <dc:title lingua="pt">Segurança em Redes Informáticas</dc:title>
+    <dc:creator>André Zúquete</dc:creator>
+    <dc:subject>Segurança em Redes</dc:subject>
+    <dc:subject>Criptografia</dc:subject>
+    <dc:description>
+      Abordagem aos conceitos de <termo>criptografia</termo>, autenticação e arquitetura de redes seguras.
+    </dc:description>
+    <dc:date>2021-05-10</dc:date>
+    <dc:language>pt-PT</dc:language>
+    <detalhesLivro>
+      <isbn>978-972-722-878-2</isbn>
+      <editora>FCA</editora>
+      <numPaginas>8500</numPaginas>
+      <cdu>004.7</cdu>
+    </detalhesLivro>
+    <adm:gestao>
+      <adm:dataIngresso>2026-01-11</adm:dataIngresso>
+      <adm:estadoConservacao>excelente</adm:estadoConservacao>
+      <adm:nivelAcesso>publico</adm:nivelAcesso>
+      <adm:hashSHA256>1a2b3c4d5e6f7a8b9c0d1e2f3a4b5c6d7e8f9a0b1c2d3e4f5a6b7c8d9e0f1a2b</adm:hashSHA256>
+    </adm:gestao>
+    <relacoes>
+      <relacaoRef tipo="suporta">DOC-0001</relacaoRef>
+    </relacoes>
+  </documento>
+
+  <!-- DOCUMENTO 03: Livro (ERRO DE VALIDADE 3 - Violação de minLength="2" em editora) -->
+  <documento id="DOC-0003" tipo="livro">
+    <dc:title lingua="pt">Cibercriminalidade - Novos Desafios, Ofensas e Soluções</dc:title>
+    <dc:creator>Inês Sousa Guedes</dc:creator>
+    <dc:creator>Marcus Alan de Melo Gomes</dc:creator>
+    <dc:subject>Cibercriminalidade</dc:subject>
+    <dc:subject>Direito Digital</dc:subject>
+    <dc:description>
+      Estudo criminológico e jurídico sobre as manifestações do <termo>cibercrime</termo> e métodos de combate.
+    </dc:description>
+    <dc:date>2021-11-20</dc:date>
+    <dc:language>pt-PT</dc:language>
+    <detalhesLivro>
+      <isbn>978-989-40-0001-2</isbn>
+      <editora>A</editora>
+      <numPaginas>310</numPaginas>
+      <cdu>343</cdu>
+    </detalhesLivro>
+    <adm:gestao>
+      <adm:dataIngresso>2026-01-12</adm:dataIngresso>
+      <adm:estadoConservacao>bom</adm:estadoConservacao>
+      <adm:nivelAcesso>publico</adm:nivelAcesso>
+      <adm:hashSHA256>8f4e2a1b9c3d5e7f6a0b9c8d7e6f5a4b3c2d1e0f9a8b7c6d5e4f3a2b1c0d9e8f</adm:hashSHA256>
+    </adm:gestao>
+    <relacoes>
+      <relacaoRef tipo="fundamenta">DOC-0006</relacaoRef>
+    </relacoes>
+  </documento>
+
+  <!-- DOCUMENTO 04: Livro (ERRO DE VALIDADE 4 - Violação de xs:keyref: DOC-9999 inexistente) -->
+  <documento id="DOC-0004" tipo="livro">
+    <dc:title lingua="en">The Fifth Domain</dc:title>
+    <dc:creator>Richard A. Clarke</dc:creator>
+    <dc:creator>Robert K. Knake</dc:creator>
+    <dc:subject>Ciberguerra</dc:subject>
+    <dc:subject>Defesa Digital</dc:subject>
+    <dc:description>
+      Análise geopolítica da <termo>ciberguerra</termo> e estratégias corporativas e estatais de resiliência.
+    </dc:description>
+    <dc:date>2019-07-16</dc:date>
+    <dc:language>en-US</dc:language>
+    <detalhesLivro>
+      <isbn>978-052-553-761-8</isbn>
+      <editora>Penguin Press</editora>
+      <numPaginas>352</numPaginas>
+      <cdu>355</cdu>
+    </detalhesLivro>
+    <adm:gestao>
+      <adm:dataIngresso>2026-01-13</adm:dataIngresso>
+      <adm:estadoConservacao>excelente</adm:estadoConservacao>
+      <adm:nivelAcesso>publico</adm:nivelAcesso>
+      <adm:hashSHA256>9f8e7d6c5b4a3f2e1d0c9b8a7f6e5d4c3b2a1f0e9d8c7b6a5f4e3d2c1b0a9f8e</adm:hashSHA256>
+    </adm:gestao>
+    <relacoes>
+      <relacaoRef tipo="complementa">DOC-9999</relacaoRef>
+    </relacoes>
+  </documento>
+
+  <!-- DOCUMENTO 05: Livro (Válido) -->
+  <documento id="DOC-0005" tipo="livro">
+    <dc:title lingua="en">The Art of Invisibility</dc:title>
+    <dc:creator>Kevin Mitnick</dc:creator>
+    <dc:creator>Robert Vamosi</dc:creator>
+    <dc:subject>Privacidade</dc:subject>
+    <dc:subject>Engenharia Social</dc:subject>
+    <dc:description>
+      Guia prático sobre proteção de <termo>privacidade</termo> e defesa contra rastreamento na Internet.
+    </dc:description>
+    <dc:date>2017-02-14</dc:date>
+    <dc:language>en-US</dc:language>
+    <detalhesLivro>
+      <isbn>978-031-638-050-8</isbn>
+      <editora>Little Brown</editora>
+      <numPaginas>320</numPaginas>
+      <cdu>004.056</cdu>
+    </detalhesLivro>
+    <adm:gestao>
+      <adm:dataIngresso>2026-01-14</adm:dataIngresso>
+      <adm:estadoConservacao>bom</adm:estadoConservacao>
+      <adm:nivelAcesso>publico</adm:nivelAcesso>
+      <adm:hashSHA256>2b3c4d5e6f7a8b9c0d1e2f3a4b5c6d7e8f9a0b1c2d3e4f5a6b7c8d9e0f1a2b3c</adm:hashSHA256>
+    </adm:gestao>
+    <relacoes>
+      <relacaoRef tipo="cita">DOC-0004</relacaoRef>
+    </relacoes>
+  </documento>
+
+  <!-- DOCUMENTO 06: Livro (Válido) -->
+  <documento id="DOC-0006" tipo="livro">
+    <dc:title lingua="pt">Introdução à Cibersegurança - A Internet, os Aspetos Legais e a Análise Digital Forense</dc:title>
+    <dc:creator>Mário Antunes</dc:creator>
+    <dc:creator>Baltazar Rodrigues</dc:creator>
+    <dc:subject>Análise Digital Forense</dc:subject>
+    <dc:subject>Direito Digital</dc:subject>
+    <dc:description>
+      Edição expandida cobrindo enquadramento legal e metodologias de <termo>análise digital forense</termo>.
+    </dc:description>
+    <dc:date>2022-01-01</dc:date>
+    <dc:language>pt-PT</dc:language>
+    <detalhesLivro>
+      <isbn>978-972-722-924-6</isbn>
+      <editora>FCA</editora>
+      <numPaginas>272</numPaginas>
+      <cdu>004.056</cdu>
+    </detalhesLivro>
+    <adm:gestao>
+      <adm:dataIngresso>2026-01-15</adm:dataIngresso>
+      <adm:estadoConservacao>excelente</adm:estadoConservacao>
+      <adm:nivelAcesso>publico</adm:nivelAcesso>
+      <adm:hashSHA256>3c4d5e6f7a8b9c0d1e2f3a4b5c6d7e8f9a0b1c2d3e4f5a6b7c8d9e0f1a2b3c4d</adm:hashSHA256>
+    </adm:gestao>
+    <relacoes>
+      <relacaoRef tipo="complementa">DOC-0001</relacaoRef>
+    </relacoes>
+  </documento>
+
+  <!-- DOCUMENTO 07: Livro (Válido) -->
+  <documento id="DOC-0007" tipo="livro">
+    <dc:title lingua="pt">Risco Empresarial e Cibersegurança</dc:title>
+    <dc:creator>António Miguel</dc:creator>
+    <dc:subject>Risco Empresarial</dc:subject>
+    <dc:subject>Governação de TI</dc:subject>
+    <dc:description>
+      Manual estratégico focado na gestão de <termo>risco cibernético</termo> e continuação do negócio.
+    </dc:description>
+    <dc:date>2024-03-01</dc:date>
+    <dc:language>pt-PT</dc:language>
+    <detalhesLivro>
+      <isbn>978-989-560-123-4</isbn>
+      <editora>Sílabo</editora>
+      <numPaginas>215</numPaginas>
+      <cdu>658</cdu>
+    </detalhesLivro>
+    <adm:gestao>
+      <adm:dataIngresso>2026-01-16</adm:dataIngresso>
+      <adm:estadoConservacao>excelente</adm:estadoConservacao>
+      <adm:nivelAcesso>publico</adm:nivelAcesso>
+      <adm:hashSHA256>4d5e6f7a8b9c0d1e2f3a4b5c6d7e8f9a0b1c2d3e4f5a6b7c8d9e0f1a2b3c4d5e</adm:hashSHA256>
+    </adm:gestao>
+    <relacoes>
+      <relacaoRef tipo="suporta">DOC-0001</relacaoRef>
+    </relacoes>
+  </documento>
+
+  <!-- SECÇÃO 2: ARTIGOS CIENTÍFICOS (DOC-0008 a DOC-0012) -->
+
+  <!-- DOCUMENTO 08: Artigo (ERRO DE VALIDADE 5 - Violação de xs:pattern em doi) -->
+  <documento id="DOC-0008" tipo="artigo">
+    <dc:title lingua="pt">A Investigação Criminal em Ambiente Digital</dc:title>
+    <dc:creator>Pedro Verdelho</dc:creator>
+    <dc:subject>Cibercriminalidade</dc:subject>
+    <dc:subject>Prova Digital</dc:subject>
+    <dc:description>
+      Artigo jurídico-técnico sobre o impacto da criminalidade informática e a validação de <termo>prova digital</termo>.
+    </dc:description>
+    <dc:date>2020-05-15</dc:date>
+    <dc:language>pt-PT</dc:language>
+    <detalhesArtigo>
+      <revista>Revista Julgar - Centro de Estudos Judiciários</revista>
+      <doi>DOI-INVALIDO-2020</doi>
+      <volume>40</volume>
+      <paginas>85-110</paginas>
+    </detalhesArtigo>
+    <adm:gestao>
+      <adm:dataIngresso>2026-01-17</adm:dataIngresso>
+      <adm:estadoConservacao>excelente</adm:estadoConservacao>
+      <adm:nivelAcesso>publico</adm:nivelAcesso>
+      <adm:hashSHA256>5e6f7a8b9c0d1e2f3a4b5c6d7e8f9a0b1c2d3e4f5a6b7c8d9e0f1a2b3c4d5e6f</adm:hashSHA256>
+    </adm:gestao>
+    <relacoes>
+      <relacaoRef tipo="cita">DOC-0006</relacaoRef>
+    </relacoes>
+  </documento>
+
+  <!-- DOCUMENTO 09: Artigo (Válido) -->
+  <documento id="DOC-0009" tipo="artigo">
+    <dc:title lingua="en">The Ransomware Epidemic: Analysis and Mitigations</dc:title>
+    <dc:creator>Kevin Savage</dc:creator>
+    <dc:creator>Peter Coogan</dc:creator>
+    <dc:creator>Lauro Lau</dc:creator>
+    <dc:subject>Ransomware</dc:subject>
+    <dc:subject>Malware</dc:subject>
+    <dc:description>
+      Análise técnica detalhada da propagação de <termo>ransomware</termo> e estratégias de mitigação em rede.
+    </dc:description>
+    <dc:date>2016-08-10</dc:date>
+    <dc:language>en-US</dc:language>
+    <detalhesArtigo>
+      <revista>IEEE Security &amp; Privacy</revista>
+      <doi>10.1109/MC.2016.350</doi>
+      <volume>14</volume>
+      <paginas>34-41</paginas>
+    </detalhesArtigo>
+    <adm:gestao>
+      <adm:dataIngresso>2026-01-18</adm:dataIngresso>
+      <adm:estadoConservacao>bom</adm:estadoConservacao>
+      <adm:nivelAcesso>publico</adm:nivelAcesso>
+      <adm:hashSHA256>6f7a8b9c0d1e2f3a4b5c6d7e8f9a0b1c2d3e4f5a6b7c8d9e0f1a2b3c4d5e6f7a</adm:hashSHA256>
+    </adm:gestao>
+    <relacoes>
+      <relacaoRef tipo="cita">DOC-0002</relacaoRef>
+    </relacoes>
+  </documento>
+
+  <!-- DOCUMENTO 10: Artigo (Válido) -->
+  <documento id="DOC-0010" tipo="artigo">
+    <dc:title lingua="en">Cybersecurity Framework for Critical Infrastructure Protection</dc:title>
+    <dc:creator>National Institute of Standards and Technology</dc:creator>
+    <dc:subject>Infraestruturas Críticas</dc:subject>
+    <dc:subject>NIST Framework</dc:subject>
+    <dc:description>
+      Artigo de síntese do modelo NIST para identificação e proteção de <termo>infraestruturas críticas</termo>.
+    </dc:description>
+    <dc:date>2018-04-16</dc:date>
+    <dc:language>en-US</dc:language>
+    <detalhesArtigo>
+      <revista>NIST Special Publication</revista>
+      <doi>10.6028/NIST.CSWP.04162018</doi>
+      <volume>1</volume>
+      <paginas>1-55</paginas>
+    </detalhesArtigo>
+    <adm:gestao>
+      <adm:dataIngresso>2026-01-19</adm:dataIngresso>
+      <adm:estadoConservacao>excelente</adm:estadoConservacao>
+      <adm:nivelAcesso>publico</adm:nivelAcesso>
+      <adm:hashSHA256>7a8b9c0d1e2f3a4b5c6d7e8f9a0b1c2d3e4f5a6b7c8d9e0f1a2b3c4d5e6f7a8b</adm:hashSHA256>
+    </adm:gestao>
+    <relacoes>
+      <relacaoRef tipo="cita">DOC-0007</relacaoRef>
+    </relacoes>
+  </documento>
+
+  <!-- DOCUMENTO 11: Artigo (Válido) -->
+  <documento id="DOC-0011" tipo="artigo">
+    <dc:title lingua="en">Machine Learning for Cyber Security Intrusion Detection: Approaches and Datasets</dc:title>
+    <dc:creator>Anna L. Buczak</dc:creator>
+    <dc:creator>Erhan Guven</dc:creator>
+    <dc:subject>Intrusion Detection</dc:subject>
+    <dc:subject>Machine Learning</dc:subject>
+    <dc:description>
+      Survey exaustivo sobre algoritmos de <termo>machine learning</termo> aplicados a sistemas de deteção de intrusão.
+    </dc:description>
+    <dc:date>2016-05-20</dc:date>
+    <dc:language>en-US</dc:language>
+    <detalhesArtigo>
+      <revista>IEEE Communications Surveys &amp; Tutorials</revista>
+      <doi>10.1109/COMST.2015.2494502</doi>
+      <volume>18</volume>
+      <paginas>1153-1176</paginas>
+    </detalhesArtigo>
+    <adm:gestao>
+      <adm:dataIngresso>2026-01-20</adm:dataIngresso>
+      <adm:estadoConservacao>excelente</adm:estadoConservacao>
+      <adm:nivelAcesso>publico</adm:nivelAcesso>
+      <adm:hashSHA256>8b9c0d1e2f3a4b5c6d7e8f9a0b1c2d3e4f5a6b7c8d9e0f1a2b3c4d5e6f7a8b9c</adm:hashSHA256>
+    </adm:gestao>
+    <relacoes>
+      <relacaoRef tipo="suporta">DOC-0017</relacaoRef>
+    </relacoes>
+  </documento>
+
+  <!-- DOCUMENTO 12: Artigo (Válido) -->
+  <documento id="DOC-0012" tipo="artigo">
+    <dc:title lingua="en">Phishing Detection Using Machine Learning: A Survey</dc:title>
+    <dc:creator>B. B. Gupta</dc:creator>
+    <dc:creator>A. Tewari</dc:creator>
+    <dc:creator>A. K. Jain</dc:creator>
+    <dc:creator>D. P. Agrawal</dc:creator>
+    <dc:subject>Phishing</dc:subject>
+    <dc:subject>Segurança Web</dc:subject>
+    <dc:description>
+      Revisão de literatura sobre técnicas de deteção de páginas e mensagens de <termo>phishing</termo>.
+    </dc:description>
+    <dc:date>2017-07-01</dc:date>
+    <dc:language>en-US</dc:language>
+    <detalhesArtigo>
+      <revista>IEEE Communications Surveys &amp; Tutorials</revista>
+      <doi>10.1109/COMST.2017.2694464</doi>
+      <volume>19</volume>
+      <paginas>1737-1756</paginas>
+    </detalhesArtigo>
+    <adm:gestao>
+      <adm:dataIngresso>2026-01-21</adm:dataIngresso>
+      <adm:estadoConservacao>excelente</adm:estadoConservacao>
+      <adm:nivelAcesso>publico</adm:nivelAcesso>
+      <adm:hashSHA256>9c0d1e2f3a4b5c6d7e8f9a0b1c2d3e4f5a6b7c8d9e0f1a2b3c4d5e6f7a8b9c0d</adm:hashSHA256>
+    </adm:gestao>
+    <relacoes>
+      <relacaoRef tipo="cita">DOC-0005</relacaoRef>
+    </relacoes>
+  </documento>
+ 
+  <!-- SECÇÃO 3: TESES ACADÉMICAS (DOC-0013 a DOC-0016) -->
+
+  <!-- DOCUMENTO 13: Tese (ERRO DE VALIDADE 6 - Violação de xs:enumeration em grau) -->
+  <documento id="DOC-0013" tipo="tese">
+    <dc:title lingua="pt">Análise Forense de Dispositivos Móveis Android</dc:title>
+    <dc:creator>Diogo Filipe da Silva Gonçalves</dc:creator>
+    <dc:subject>Forense Digital</dc:subject>
+    <dc:subject>Android Security</dc:subject>
+    <dc:description>
+      Dissertação de mestrado focada na extração e validação de evidências em <termo>dispositivos móveis</termo>.
+    </dc:description>
+    <dc:date>2019-11-15</dc:date>
+    <dc:language>pt-PT</dc:language>
+    <detalhesTese>
+      <grau>Pós-Doutoramento</grau>
+      <instituicao>Instituto Superior Técnico - Universidade de Lisboa</instituicao>
+      <orientador>Carlos Ribeiro</orientador>
+    </detalhesTese>
+    <adm:gestao>
+      <adm:dataIngresso>2026-01-22</adm:dataIngresso>
+      <adm:estadoConservacao>bom</adm:estadoConservacao>
+      <adm:nivelAcesso>publico</adm:nivelAcesso>
+      <adm:hashSHA256>0d1e2f3a4b5c6d7e8f9a0b1c2d3e4f5a6b7c8d9e0f1a2b3c4d5e6f7a8b9c0d1e</adm:hashSHA256>
+    </adm:gestao>
+    <relacoes>
+      <relacaoRef tipo="fundamenta">DOC-0006</relacaoRef>
+    </relacoes>
+  </documento>
+
+  <!-- DOCUMENTO 14: Tese (Válido) -->
+  <documento id="DOC-0014" tipo="tese">
+    <dc:title lingua="pt">Implementação de um Sistema de Deteção de Intrusões Baseado em Aprendizagem Automática</dc:title>
+    <dc:creator>Tiago André dos Santos Rodrigues</dc:creator>
+    <dc:subject>IDS</dc:subject>
+    <dc:subject>Aprendizagem Automática</dc:subject>
+    <dc:description>
+      Projeto de mestrado sobre desenvolvimento de um motor de <termo>deteção de intrusão</termo> em tempo real.
+    </dc:description>
+    <dc:date>2020-10-28</dc:date>
+    <dc:language>pt-PT</dc:language>
+    <detalhesTese>
+      <grau>Mestrado</grau>
+      <instituicao>Universidade do Minho</instituicao>
+      <orientador>Alexandre Santos</orientador>
+    </detalhesTese>
+    <adm:gestao>
+      <adm:dataIngresso>2026-01-23</adm:dataIngresso>
+      <adm:estadoConservacao>bom</adm:estadoConservacao>
+      <adm:nivelAcesso>publico</adm:nivelAcesso>
+      <adm:hashSHA256>1e2f3a4b5c6d7e8f9a0b1c2d3e4f5a6b7c8d9e0f1a2b3c4d5e6f7a8b9c0d1e2f</adm:hashSHA256>
+    </adm:gestao>
+    <relacoes>
+      <relacaoRef tipo="fundamenta">DOC-0011</relacaoRef>
+    </relacoes>
+  </documento>
+
+  <!-- DOCUMENTO 15: Tese (Válido) -->
+  <documento id="DOC-0015" tipo="tese">
+    <dc:title lingua="pt">Arquitetura de Segurança Zero Trust para Ambientes Empresariais</dc:title>
+    <dc:creator>Lucas Rafael de Oliveira Ribeiro</dc:creator>
+    <dc:subject>Zero Trust</dc:subject>
+    <dc:subject>Segurança Empresarial</dc:subject>
+    <dc:description>
+      Dissertação de mestrado avaliando o modelo <termo>Zero Trust</termo> na prevenção de acessos indevidos.
+    </dc:description>
+    <dc:date>2021-09-30</dc:date>
+    <dc:language>pt-PT</dc:language>
+    <detalhesTese>
+      <grau>Mestrado</grau>
+      <instituicao>Faculdade de Engenharia da Universidade do Porto</instituicao>
+      <orientador>Manuel Ricardo</orientador>
+    </detalhesTese>
+    <adm:gestao>
+      <adm:dataIngresso>2026-01-24</adm:dataIngresso>
+      <adm:estadoConservacao>excelente</adm:estadoConservacao>
+      <adm:nivelAcesso>publico</adm:nivelAcesso>
+      <adm:hashSHA256>2f3a4b5c6d7e8f9a0b1c2d3e4f5a6b7c8d9e0f1a2b3c4d5e6f7a8b9c0d1e2f3a</adm:hashSHA256>
+    </adm:gestao>
+    <relacoes>
+      <relacaoRef tipo="fundamenta">DOC-0002</relacaoRef>
+    </relacoes>
+  </documento>
+
+  <!-- DOCUMENTO 16: Tese (Válido) -->
+  <documento id="DOC-0016" tipo="tese">
+    <dc:title lingua="pt">Framework de Avaliação de Risco de Cibersegurança em Pequenas e Médias Empresas</dc:title>
+    <dc:creator>Sofia Alexandra Martins Coelho</dc:creator>
+    <dc:subject>Avaliação de Risco</dc:subject>
+    <dc:subject>PMEs</dc:subject>
+    <dc:description>
+      Dissertação sobre metodologias simplificadas de análise de <termo>risco cibernético</termo> para PMEs.
+    </dc:description>
+    <dc:date>2022-12-10</dc:date>
+    <dc:language>pt-PT</dc:language>
+    <detalhesTese>
+      <grau>Mestrado</grau>
+      <instituicao>Universidade de Aveiro</instituicao>
+      <orientador>Diogo Gomes</orientador>
+    </detalhesTese>
+    <adm:gestao>
+      <adm:dataIngresso>2026-01-25</adm:dataIngresso>
+      <adm:estadoConservacao>excelente</adm:estadoConservacao>
+      <adm:nivelAcesso>publico</adm:nivelAcesso>
+      <adm:hashSHA256>3a4b5c6d7e8f9a0b1c2d3e4f5a6b7c8d9e0f1a2b3c4d5e6f7a8b9c0d1e2f3a4b</adm:hashSHA256>
+    </adm:gestao>
+    <relacoes>
+      <relacaoRef tipo="fundamenta">DOC-0007</relacaoRef>
+    </relacoes>
+  </documento>
+
+  <!-- =================================================================== -->
+  <!-- SECÇÃO 4: DATASETS E NORMAS TÉCNICAS (DOC-0017 a DOC-0020)           -->
+  <!-- =================================================================== -->
+
+  <!-- DOCUMENTO 17: Dataset (ERRO DE VALIDADE 7 - Violação de xs:pattern em adm:hashSHA256) -->
+  <documento id="DOC-0017" tipo="multimedia">
+    <dc:title lingua="en">NSL-KDD Dataset for Network Intrusion Detection</dc:title>
+    <dc:creator>Canadian Institute for Cybersecurity</dc:creator>
+    <dc:subject>Dataset</dc:subject>
+    <dc:subject>Intrusion Detection</dc:subject>
+    <dc:description>
+      Conjunto de dados de referência internacional para treino e teste de motores de <termo>deteção de intrusão</termo>.
+    </dc:description>
+    <dc:date>2009-06-01</dc:date>
+    <dc:language>en-US</dc:language>
+    <detalhesMultimedia>
+      <formatoFicheiro>CSV/ARFF</formatoFicheiro>
+      <tamanhoMB>350.00</tamanhoMB>
+      <urlDownload>https://www.unb.ca/cic/datasets/nsl.html</urlDownload>
+    </detalhesMultimedia>
+    <adm:gestao>
+      <adm:dataIngresso>2026-01-26</adm:dataIngresso>
+      <adm:estadoConservacao>excelente</adm:estadoConservacao>
+      <adm:nivelAcesso>publico</adm:nivelAcesso>
+      <adm:hashSHA256>abc12345</adm:hashSHA256>
+    </adm:gestao>
+    <relacoes>
+      <relacaoRef tipo="suporta">DOC-0011</relacaoRef>
+    </relacoes>
+  </documento>
+
+  <!-- DOCUMENTO 18: Dataset (ERRO DE VALIDADE 8 - Violação de totalDigits="7" e fractionDigits="2" em tamanhoMB) -->
+  <documento id="DOC-0018" tipo="multimedia">
+    <dc:title lingua="en">CIC-IDS2017 Dataset: Intrusion Detection Evaluation Dataset</dc:title>
+    <dc:creator>Canadian Institute for Cybersecurity</dc:creator>
+    <dc:subject>Dataset</dc:subject>
+    <dc:subject>PCAP</dc:subject>
+    <dc:description>
+      Dataset contendo tráfego real de rede e simulações de ataques de <termo>DDoS</termo> e Brute Force em PCAP.
+    </dc:description>
+    <dc:date>2017-07-15</dc:date>
+    <dc:language>en-US</dc:language>
+    <detalhesMultimedia>
+      <formatoFicheiro>ZIP/PCAP</formatoFicheiro>
+      <tamanhoMB>5120.1234</tamanhoMB>
+      <urlDownload>https://www.unb.ca/cic/datasets/ids-2017.html</urlDownload>
+    </detalhesMultimedia>
+    <adm:gestao>
+      <adm:dataIngresso>2026-01-27</adm:dataIngresso>
+      <adm:estadoConservacao>excelente</adm:estadoConservacao>
+      <adm:nivelAcesso>publico</adm:nivelAcesso>
+      <adm:hashSHA256>5c6d7e8f9a0b1c2d3e4f5a6b7c8d9e0f1a2b3c4d5e6f7a8b9c0d1e2f3a4b5c6d</adm:hashSHA256>
+    </adm:gestao>
+    <relacoes>
+      <relacaoRef tipo="suporta">DOC-0014</relacaoRef>
+    </relacoes>
+  </documento>
+
+  <!-- DOCUMENTO 19: Norma Técnica (Válido) -->
+  <documento id="DOC-0019" tipo="multimedia">
+    <dc:title lingua="en">ISO/IEC 27001:2022 Information Security Standard</dc:title>
+    <dc:creator>International Organization for Standardization</dc:creator>
+    <dc:subject>Norma Técnica</dc:subject>
+    <dc:subject>SGSI</dc:subject>
+    <dc:description>
+      Norma internacional oficial especificando os requisitos para um Sistema de Gestão de <termo>Segurança da Informação</termo>.
+    </dc:description>
+    <dc:date>2022-10-25</dc:date>
+    <dc:language>en-US</dc:language>
+    <detalhesMultimedia>
+      <formatoFicheiro>PDF/Norma</formatoFicheiro>
+      <tamanhoMB>12.50</tamanhoMB>
+      <urlDownload>https://www.iso.org/standard/27001</urlDownload>
+    </detalhesMultimedia>
+    <adm:gestao>
+      <adm:dataIngresso>2026-01-28</adm:dataIngresso>
+      <adm:estadoConservacao>excelente</adm:estadoConservacao>
+      <adm:nivelAcesso>publico</adm:nivelAcesso>
+      <adm:hashSHA256>6d7e8f9a0b1c2d3e4f5a6b7c8d9e0f1a2b3c4d5e6f7a8b9c0d1e2f3a4b5c6d7e</adm:hashSHA256>
+    </adm:gestao>
+    <relacoes>
+      <relacaoRef tipo="suporta">DOC-0007</relacaoRef>
+    </relacoes>
+  </documento>
+
+  <!-- DOCUMENTO 20: Relatório Oficial (Válido) -->
+  <documento id="DOC-0020" tipo="multimedia">
+    <dc:title lingua="en">ENISA Threat Landscape 2023</dc:title>
+    <dc:creator>European Union Agency for Cybersecurity</dc:creator>
+    <dc:subject>Relatório Oficial</dc:subject>
+    <dc:subject>Ameaças Cibernéticas</dc:subject>
+    <dc:description>
+      Relatório oficial anual da ENISA mapeando as principais <termo>ameaças cibernéticas</termo> e vetores de ataque na Europa.
+    </dc:description>
+    <dc:date>2023-11-01</dc:date>
+    <dc:language>en-US</dc:language>
+    <detalhesMultimedia>
+      <formatoFicheiro>PDF/Relatório</formatoFicheiro>
+      <tamanhoMB>45.00</tamanhoMB>
+      <urlDownload>https://www.enisa.europa.eu/publications/enisa-threat-landscape-2023</urlDownload>
+    </detalhesMultimedia>
+    <adm:gestao>
+      <adm:dataIngresso>2026-01-29</adm:dataIngresso>
+      <adm:estadoConservacao>excelente</adm:estadoConservacao>
+      <adm:nivelAcesso>publico</adm:nivelAcesso>
+      <adm:hashSHA256>7e8f9a0b1c2d3e4f5a6b7c8d9e0f1a2b3c4d5e6f7a8b9c0d1e2f3a4b5c6d7e8f</adm:hashSHA256>
+    </adm:gestao>
+    <relacoes>
+      <relacaoRef tipo="suporta">DOC-0008</relacaoRef>
+    </relacoes>
+  </documento>
+
+</BiblioPI>

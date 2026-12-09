@@ -6,9 +6,7 @@
           xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
           xsi:schemaLocation="http://ispgaya.pt/pi/bibliopi catalogo.xsd">
 
-    <!-- =================================================================== -->
-  <!-- SECÇÃO 1: LIVROS (DOC-0001 a DOC-0007)                              -->
-  <!-- =================================================================== -->
+  <!-- SECÇÃO 1: LIVROS (DOC-0001 a DOC-0007) -->
 
   <!-- DOCUMENTO 01: Livro (Introdução à Cibersegurança - 2018) -->
   <documento id="DOC-0001" tipo="livro">
@@ -211,9 +209,7 @@
     </relacoes>
   </documento>
 
-  <!-- =================================================================== -->
-  <!-- SECÇÃO 2: ARTIGOS CIENTÍFICOS (DOC-0008 a DOC-0012)                 -->
-  <!-- =================================================================== -->
+  <!-- SECÇÃO 2: ARTIGOS CIENTÍFICOS (DOC-0008 a DOC-0012) -->
 
   <!-- DOCUMENTO 08: Artigo (A Investigação Criminal em Ambiente Digital) -->
   <documento id="DOC-0008" tipo="artigo">
@@ -361,9 +357,7 @@
     </relacoes>
   </documento>
 
-  <!-- =================================================================== -->
-  <!-- SECÇÃO 3: TESES ACADÉMICAS (DOC-0013 a DOC-0016)                     -->
-  <!-- =================================================================== -->
+  <!-- SECÇÃO 3: TESES ACADÉMICAS (DOC-0013 a DOC-0016) -->
 
   <!-- DOCUMENTO 13: Tese (Análise Forense de Dispositivos Móveis Android - IST) -->
   <documento id="DOC-0013" tipo="tese">
@@ -473,9 +467,7 @@
     </relacoes>
   </documento>
 
-  <!-- =================================================================== -->
-  <!-- SECÇÃO 4: DATASETS E NORMAS TÉCNICAS (DOC-0017 a DOC-0020)           -->
-  <!-- =================================================================== -->
+  <!-- SECÇÃO 4: DATASETS E NORMAS TÉCNICAS (DOC-0017 a DOC-0020) -->
 
   <!-- DOCUMENTO 17: Dataset (NSL-KDD Dataset for Network Intrusion Detection) -->
   <documento id="DOC-0017" tipo="multimedia">

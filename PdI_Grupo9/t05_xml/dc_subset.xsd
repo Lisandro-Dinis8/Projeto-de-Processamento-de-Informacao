@@ -9,14 +9,14 @@
            xmlns:bio="http://ispgaya.pt/pi/bibliopi"
            elementFormDefault="qualified">
 
-    <xs:import namespace="http://ispgaya.pt/pi/bibliopi" schemaLocation="catalogo.xsd">
+    <xs:import namespace="http://ispgaya.pt/pi/bibliopi" schemaLocation="catalogo.xsd"/>
 
     <!-- Título com atributo de língua (xs:simpleContent / xs:extension) -->
     <xs:element name="title">
         <xs:complexType>
             <xs:simpleContent>
                 <xs:extension base="xs:string">
-                    <xs:attribute name="lingua" type="xs:language" use="optional" default="pt">
+                    <xs:attribute name="lingua" type="xs:language" use="optional" default="pt"/>
                 </xs:extension>
             </xs:simpleContent>
         </xs:complexType>
@@ -27,7 +27,7 @@
 
     <!-- Descrição com conteúdo misto (mixed="true") para suportar <termo> -->
     <xs:element name="description">
-        <xs:compexType mixed="true">
+        <xs:complexType mixed="true">
             <xs:sequence>
                 <xs:element ref="bio:termo" minOccurs="0" maxOccurs="unbounded"/>
             </xs:sequence>
