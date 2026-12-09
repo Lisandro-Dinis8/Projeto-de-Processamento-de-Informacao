@@ -15,7 +15,8 @@ Quanto à expressividade a linguagem natural é alta, enquanto que a formal é a
 Quanto à interpretabilidade por máquina, a natural está com probabilidade de falha, enquanto que a estruturada faria uma análise automática de um documento, segundo diversas regras, o que faria com que usasse este na Bibliopi.
 Por fim, a validação, a natural é dificil e subjetiva enquanto que a estruturada usa diversas formas para conseguir validar, o que faria com que usasse esta para o caso.
 
-**P3 -** 
+**P3 -** Quanto à ambiguidade, esta surge quando uma expressão admite mais do que uma interpretação válida, ou seja, caso seja lexical, uma palavra pode ter vários sentidos (Ex: Eu vi um banco à beira do parque. Em que banco pode ser o de sentar, ou o banco de levantar dinheiro); ou sintática em que a estrutura gramatical permite várias leituras (Ex: O meu professor avaliou o projeto do Henrique com atraso, em que pode ser considerada avaliação tardia ou por causa do projeto ser entregue tarde); quanto à semântica, em que o significado global oscila por problemas de referência/anáfora ou escopo. Ex: "O Henrique avisou ao Fernando que ele precisaria de atualizar a palavra-passe", em que ele pode ser considerado como Henrique ou Fernando; e, por fim, a pragmática, em que esta depende do contexto e da interação do falante (contendo ironia, indiretas, sarcasmos, entre outros). (Ex: "Estou com calor", podendo inferir ao facto de ser literal ou ser um pedido direto para ligar o ar condicionado).
+Para a desambiguação do Sentido das Palavras, (WSD), esta identifica qual o sentido exato de uma palavra num dado contexto através de duas abordagens: por contexto local, em que analisaria as palavras vizinhas do termo ambíguo. Em "Levantei dinheiro no banco", considerando o levantamento como instituição financeira
 
 
 
@@ -47,10 +48,9 @@ Do topo, encontram-se os registos do processador e as caches (memórias volátei
 A RAID não substitui o backup, devido a esta por combinar com discos físicos para garantir a disponibilidade e a tolerância a diversas falhas de hardware. Contudo, não constitui backup, porque este replica imediatamente eliminações acidentais, corrupção lógica ou ataques de ransoware para todos os discos, não permitindo restaurar um estado anterior.
 A nível do modelo relacional da Base de Dados, este organiza os dados estruturados em tabelas com chaves, integridade referencial e consultas em SQL, dominando os sisstemas transacionais. Quanto ao modelo documental, este guarda os documentos (JSON, como por exemplo) em coleções com esquemas flexíveis, adequado a estruturas e atributos variáveis. Quanto à chave-valor, esta associa pares key -> value para acesso ultrarrápido, ideial para caches e sessões temporárias. Por fim, em grafo, que este modela nós e arestas com propriedades para relações complexas, como redes sociais, deteção de fraudes e knowledge graphs.
 
-
-
-**P10 -**
-
+**P10 -** Quanto aos modelos de recuperação da informação, o modelo booleano trata dos documentos como sendo conjuntos de termos, recorrendo a operadores lógicos (AND, OR, NOT). É um modelo simples e exato, mas não ordena por relevância. Já o modelo vetorial representa documentos e consultas como vetores, usando a similaridade do cosseno para calculo da proximidade e ordenar resultados por relevância, permitindo correspondência parcial. Por fim, o probabilistico, em que este estima a probabilidade de relevância, através de modelos como por exemplo o BM25, servindo de base aos motores de busca modernos.
+Nos registos de pesquisa e nos índices, o índice invertido, evitará percorrer toda a coleção a cada pesquisa ao mapear cada termo para a lista de documentos e respetivas posições onde ocorre. A sua construção envolve análise lexical do mesmo, permitindo cruzar listas rapidamente. A recuperação semântica vai além das palavras-chave literais para captar a intenção e o significando, recorrendo a ontologias, embeddings e pesquisa vetorial (ANN), enquanto que o RAG recupera passagens relevantes e fornece-as como contexto a um modelo de linguagem (LLM), reduzindo alucinações e ancorando as respostas nas fontes.
+A nível dos riscos de privacidade, dividimos estes em dois. Os registos de pesquisa, estes podem expor intenções sensíveis dos utilizadores, exigindo minimização da retenção, encriptando e controlando os acessos, e quanto aos índices, em que o RGPD aplicar-se-á também a índices e cópias derivadas, podendo apagar o documento original sem atualizar o índice, originando um erro clássico de conformidade.
 
 
 **P11 -**
