@@ -1,0 +1,53 @@
+{
+  "peso": 31,
+  "0": {
+    "peso": 13,
+    "0": {
+      "peso": 5,
+      "0": {
+        "peso": 2,
+        "0": { "simbolo": "P", "peso": 1, "codigo": "0000" },
+        "1": { "simbolo": "S", "peso": 1, "codigo": "0001" }
+      },
+      "1": {
+        "peso": 3,
+        "0": { "simbolo": "Y", "peso": 1, "codigo": "0010" },
+        "1": { "simbolo": "B", "peso": 2, "codigo": "0011" }
+      }
+    },
+    "1": {
+      "peso": 8,
+      "0": { "simbolo": "_", "peso": 4, "codigo": "010" },
+      "1": {
+        "peso": 4,
+        "0": { "simbolo": "D", "peso": 2, "codigo": "0110" },
+        "1": { "simbolo": "G", "peso": 2, "codigo": "0111" }
+      }
+    }
+  },
+  "1": {
+    "peso": 18,
+    "0": {
+      "peso": 8,
+      "0": {
+        "peso": 4,
+        "0": { "simbolo": "L", "peso": 2, "codigo": "1000" },
+        "1": { "simbolo": "O", "peso": 2, "codigo": "1001" }
+      },
+      "1": {
+        "peso": 4,
+        "0": { "simbolo": "T", "peso": 2, "codigo": "1010" },
+        "1": {
+          "peso": 2,
+          "0": { "simbolo": "C", "peso": 1, "codigo": "10110" },
+          "1": { "simbolo": "E", "peso": 1, "codigo": "10111" }
+        }
+      }
+    },
+    "1": {
+      "peso": 10,
+      "0": { "simbolo": "A", "peso": 5, "codigo": "110" },
+      "1": { "simbolo": "I", "peso": 5, "codigo": "111" }
+    }
+  }
+}

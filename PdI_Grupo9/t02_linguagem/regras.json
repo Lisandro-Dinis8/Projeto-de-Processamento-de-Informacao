@@ -1,0 +1,76 @@
+{
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "conjunto de regras": {
+        "versao": "1.0",
+        "dominio": "BiblioPI",
+        "regras":[
+            {
+                "id":"r1",
+                "nome":"Limite de empréstimos",
+                "descricao":"Número máximo de documentos ou livros emprestados",
+                "condicoes":[
+                    {
+                        "condicao":"Número máximo de empréstimos permitidos para cada utilizador",
+                        "parametro": "emprestimos_ativos",
+                        "operador1": "<=",
+                        "valor1":3,
+                        "unidade1":"exemplares",
+                        "parametros":"dias_emprestimo",
+                        "operador2": "<=",
+                        "valor2":30,
+                        "unidade2":"dias",
+                        "acao":"Se o utilizador exceder o limite de empréstimos, ele não poderá emprestar mais documentos ou livros até que devolva os itens emprestados.",
+                        "perfis": ["aluno", "professor", "funcionario", "externo"],
+                        "excecoes": ["professor", "externo"]
+
+                    }
+
+                ]
+            },
+            {
+                "id":"r2",
+                "nome":"Limite de renovação",
+                "descricao":"Número máximo de renovações permitidas para cada documento ou livro emprestado",
+                "parametro1":"renovacoes_ativas",
+                "operador1":"<=",
+                "valor1":2,
+                "unidade1":"renovações",
+                "parametro2":"dias_renovacao",
+                "operador2":"<=",
+                "valor2":15,
+                "unidade2":"dias",
+                "acao":"Se o utilizador exceder o limite de renovações, ele não poderá renovar o documento ou livro até que devolva o item emprestado.",
+                "perfis": ["aluno", "professor", "funcionario", "externo"],
+                "excecoes": ["professor", "externo"]
+            },
+            {
+                "id":"r3",
+                "nome":"Tolerância de atraso",
+                "descricao":"Número máximo de dias para a devolução de um documento ou livro emprestado antes de ser considerado em atraso",
+                "parametro1":"dias_atraso",
+                "operador1":"<=",
+                "valor1":5,
+                "unidade1":"dias",
+                "acao":"Se o utilizador não devolver o documento ou livro dentro do prazo de devolução, ele será considerado em atraso e estará sujeito à penalidade de 0.30 cêntimos por dia de atraso.",
+                "perfis": ["aluno", "professor", "funcionario", "externo"],
+                "excecoes": ["professor", "externo"],
+                "parametro2":"multa_ativa",
+                "operador2":"<=",
+                "valor2":0.30,
+                "unidade2":"cêntimos/dia"
+            },
+            {
+                "id":"r4",
+                "nome":"Sessão inativa",
+                "descricao":"Tempo máximo de inatividade permitido para uma sessão do utilizador antes de ser encerrada automaticamente",
+                "parametro":"tempo_inatividade",
+                "operador1":"<=",
+                "valor1":15,
+                "unidade1":"minutos",
+                "acao":"Se o utilizador permanecer inativo por mais de 15 minutos, a sessão será encerrada automaticamente e precisará de fazer login novamente para continuar a usar o sistema.",
+                "perfis": ["aluno", "professor", "funcionario", "externo"]
+            }   
+        ]
+
+    }
+}

@@ -1,0 +1,733 @@
+{
+  "metainformacao": {
+    "schema_version": "1.0.0",
+    "gerado_em": "2026-12-09T20:48:00Z",
+    "origem": "Catálogo Digital BiblioPI - ISPGAYA (T6)",
+    "confidencialidade": "publico"
+  },
+  "documentos": [
+    {
+      "id": "DOC-0001",
+      "tipo": "livro",
+      "titulo": {
+        "texto": "Introdução à Cibersegurança",
+        "lingua": "pt"
+      },
+      "autores": [
+        "Mário Antunes",
+        "Baltazar Rodrigues"
+      ],
+      "assuntos": [
+        "Cibersegurança",
+        "Proteção de Dados"
+      ],
+      "descricao": "Manual introdutório focado nos pilares de cibersegurança e boas práticas de proteção de redes.",
+      "data_publicacao": "2018-01-01",
+      "idioma": "pt-PT",
+      "detalhes_especificos": {
+        "isbn": "978-972-722-861-4",
+        "editora": "FCA",
+        "num_paginas": 250,
+        "cdu": "004.056"
+      },
+      "gestao": {
+        "data_ingresso": "2026-01-10",
+        "estado_conservacao": "bom",
+        "nivel_acesso": "publico",
+        "hash_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "relacoes": [
+        {
+          "tipo": "complementa",
+          "referencia_id": "DOC-0006"
+        }
+      ]
+    },
+    {
+      "id": "DOC-0002",
+      "tipo": "livro",
+      "titulo": {
+        "texto": "Segurança em Redes Informáticas",
+        "lingua": "pt"
+      },
+      "autores": [
+        "André Zúquete"
+      ],
+      "assuntos": [
+        "Segurança em Redes",
+        "Criptografia"
+      ],
+      "descricao": "Abordagem aos conceitos de criptografia, autenticação e arquitetura de redes seguras.",
+      "data_publicacao": "2021-05-10",
+      "idioma": "pt-PT",
+      "detalhes_especificos": {
+        "isbn": "978-972-722-878-2",
+        "editora": "FCA",
+        "num_paginas": 420,
+        "cdu": "004.7"
+      },
+      "gestao": {
+        "data_ingresso": "2026-01-11",
+        "estado_conservacao": "excelente",
+        "nivel_acesso": "publico",
+        "hash_sha256": "1a2b3c4d5e6f7a8b9c0d1e2f3a4b5c6d7e8f9a0b1c2d3e4f5a6b7c8d9e0f1a2b"
+      },
+      "relacoes": [
+        {
+          "tipo": "suporta",
+          "referencia_id": "DOC-0001"
+        }
+      ]
+    },
+    {
+      "id": "DOC-0003",
+      "tipo": "livro",
+      "titulo": {
+        "texto": "Cibercriminalidade - Novos Desafios, Ofensas e Soluções",
+        "lingua": "pt"
+      },
+      "autores": [
+        "Inês Sousa Guedes",
+        "Marcus Alan de Melo Gomes"
+      ],
+      "assuntos": [
+        "Cibercriminalidade",
+        "Direito Digital"
+      ],
+      "descricao": "Estudo criminológico e jurídico sobre as manifestações do cibercrime e métodos de combate.",
+      "data_publicacao": "2021-11-20",
+      "idioma": "pt-PT",
+      "detalhes_especificos": {
+        "isbn": "978-989-40-0001-2",
+        "editora": "Almedina",
+        "num_paginas": 310,
+        "cdu": "343"
+      },
+      "gestao": {
+        "data_ingresso": "2026-01-12",
+        "estado_conservacao": "bom",
+        "nivel_acesso": "publico",
+        "hash_sha256": "8f4e2a1b9c3d5e7f6a0b9c8d7e6f5a4b3c2d1e0f9a8b7c6d5e4f3a2b1c0d9e8f"
+      },
+      "relacoes": [
+        {
+          "tipo": "fundamenta",
+          "referencia_id": "DOC-0006"
+        }
+      ]
+    },
+    {
+      "id": "DOC-0004",
+      "tipo": "livro",
+      "titulo": {
+        "texto": "The Fifth Domain",
+        "lingua": "en"
+      },
+      "autores": [
+        "Richard A. Clarke",
+        "Robert K. Knake"
+      ],
+      "assuntos": [
+        "Ciberguerra",
+        "Defesa Digital"
+      ],
+      "descricao": "Análise geopolítica da ciberguerra e estratégias corporativas e estatais de resiliência.",
+      "data_publicacao": "2019-07-16",
+      "idioma": "en-US",
+      "detalhes_especificos": {
+        "isbn": "978-052-553-761-8",
+        "editora": "Penguin Press",
+        "num_paginas": 352,
+        "cdu": "355"
+      },
+      "gestao": {
+        "data_ingresso": "2026-01-13",
+        "estado_conservacao": "excelente",
+        "nivel_acesso": "publico",
+        "hash_sha256": "9f8e7d6c5b4a3f2e1d0c9b8a7f6e5d4c3b2a1f0e9d8c7b6a5f4e3d2c1b0a9f8e"
+      },
+      "relacoes": [
+        {
+          "tipo": "complementa",
+          "referencia_id": "DOC-0005"
+        }
+      ]
+    },
+    {
+      "id": "DOC-0005",
+      "tipo": "livro",
+      "titulo": {
+        "texto": "The Art of Invisibility",
+        "lingua": "en"
+      },
+      "autores": [
+        "Kevin Mitnick",
+        "Robert Vamosi"
+      ],
+      "assuntos": [
+        "Privacidade",
+        "Engenharia Social"
+      ],
+      "descricao": "Guia prático sobre proteção de privacidade e defesa contra rastreamento na Internet.",
+      "data_publicacao": "2017-02-14",
+      "idioma": "en-US",
+      "detalhes_especificos": {
+        "isbn": "978-031-638-050-8",
+        "editora": "Little Brown",
+        "num_paginas": 320,
+        "cdu": "004.056"
+      },
+      "gestao": {
+        "data_ingresso": "2026-01-14",
+        "estado_conservacao": "bom",
+        "nivel_acesso": "publico",
+        "hash_sha256": "2b3c4d5e6f7a8b9c0d1e2f3a4b5c6d7e8f9a0b1c2d3e4f5a6b7c8d9e0f1a2b3c"
+      },
+      "relacoes": [
+        {
+          "tipo": "cita",
+          "referencia_id": "DOC-0004"
+        }
+      ]
+    },
+    {
+      "id": "DOC-0006",
+      "tipo": "livro",
+      "titulo": {
+        "texto": "Introdução à Cibersegurança - A Internet, os Aspetos Legais e a Análise Digital Forense",
+        "lingua": "pt"
+      },
+      "autores": [
+        "Mário Antunes",
+        "Baltazar Rodrigues"
+      ],
+      "assuntos": [
+        "Análise Digital Forense",
+        "Direito Digital"
+      ],
+      "descricao": "Edição expandida cobrindo enquadramento legal e metodologias de análise digital forense.",
+      "data_publicacao": "2022-01-01",
+      "idioma": "pt-PT",
+      "detalhes_especificos": {
+        "isbn": "978-972-722-924-6",
+        "editora": "FCA",
+        "num_paginas": 272,
+        "cdu": "004.056"
+      },
+      "gestao": {
+        "data_ingresso": "2026-01-15",
+        "estado_conservacao": "excelente",
+        "nivel_acesso": "publico",
+        "hash_sha256": "3c4d5e6f7a8b9c0d1e2f3a4b5c6d7e8f9a0b1c2d3e4f5a6b7c8d9e0f1a2b3c4d"
+      },
+      "relacoes": [
+        {
+          "tipo": "complementa",
+          "referencia_id": "DOC-0001"
+        }
+      ]
+    },
+    {
+      "id": "DOC-0007",
+      "tipo": "livro",
+      "titulo": {
+        "texto": "Risco Empresarial e Cibersegurança",
+        "lingua": "pt"
+      },
+      "autores": [
+        "António Miguel"
+      ],
+      "assuntos": [
+        "Risco Empresarial",
+        "Governação de TI"
+      ],
+      "descricao": "Manual estratégico focado na gestão de risco cibernético e continuação do negócio.",
+      "data_publicacao": "2024-03-01",
+      "idioma": "pt-PT",
+      "detalhes_especificos": {
+        "isbn": "978-989-560-123-4",
+        "editora": "Sílabo",
+        "num_paginas": 215,
+        "cdu": "658"
+      },
+      "gestao": {
+        "data_ingresso": "2026-01-16",
+        "estado_conservacao": "excelente",
+        "nivel_acesso": "publico",
+        "hash_sha256": "4d5e6f7a8b9c0d1e2f3a4b5c6d7e8f9a0b1c2d3e4f5a6b7c8d9e0f1a2b3c4d5e"
+      },
+      "relacoes": [
+        {
+          "tipo": "suporta",
+          "referencia_id": "DOC-0001"
+        }
+      ]
+    },
+    {
+      "id": "DOC-0008",
+      "tipo": "artigo",
+      "titulo": {
+        "texto": "A Investigação Criminal em Ambiente Digital",
+        "lingua": "pt"
+      },
+      "autores": [
+        "Pedro Verdelho"
+      ],
+      "assuntos": [
+        "Cibercriminalidade",
+        "Prova Digital"
+      ],
+      "descricao": "Artigo jurídico-técnico sobre o impacto da criminalidade informática e a validação de prova digital.",
+      "data_publicacao": "2020-05-15",
+      "idioma": "pt-PT",
+      "detalhes_especificos": {
+        "revista": "Revista Julgar - Centro de Estudos Judiciários",
+        "doi": "10.14195/2182-9853_20_5",
+        "volume": 40,
+        "paginas": "85-110"
+      },
+      "gestao": {
+        "data_ingresso": "2026-01-17",
+        "estado_conservacao": "excelente",
+        "nivel_acesso": "publico",
+        "hash_sha256": "5e6f7a8b9c0d1e2f3a4b5c6d7e8f9a0b1c2d3e4f5a6b7c8d9e0f1a2b3c4d5e6f"
+      },
+      "relacoes": [
+        {
+          "tipo": "cita",
+          "referencia_id": "DOC-0006"
+        }
+      ]
+    },
+    {
+      "id": "DOC-0009",
+      "tipo": "artigo",
+      "titulo": {
+        "texto": "The Ransomware Epidemic: Analysis and Mitigations",
+        "lingua": "en"
+      },
+      "autores": [
+        "Kevin Savage",
+        "Peter Coogan",
+        "Lauro Lau"
+      ],
+      "assuntos": [
+        "Ransomware",
+        "Malware"
+      ],
+      "descricao": "Análise técnica detalhada da propagação de ransomware e estratégias de mitigação em rede.",
+      "data_publicacao": "2016-08-10",
+      "idioma": "en-US",
+      "detalhes_especificos": {
+        "revista": "IEEE Security & Privacy",
+        "doi": "10.1109/MC.2016.350",
+        "volume": 14,
+        "paginas": "34-41"
+      },
+      "gestao": {
+        "data_ingresso": "2026-01-18",
+        "estado_conservacao": "bom",
+        "nivel_acesso": "publico",
+        "hash_sha256": "6f7a8b9c0d1e2f3a4b5c6d7e8f9a0b1c2d3e4f5a6b7c8d9e0f1a2b3c4d5e6f7a"
+      },
+      "relacoes": [
+        {
+          "tipo": "cita",
+          "referencia_id": "DOC-0002"
+        }
+      ]
+    },
+    {
+      "id": "DOC-0010",
+      "tipo": "artigo",
+      "titulo": {
+        "texto": "Cybersecurity Framework for Critical Infrastructure Protection",
+        "lingua": "en"
+      },
+      "autores": [
+        "National Institute of Standards and Technology"
+      ],
+      "assuntos": [
+        "Infraestruturas Críticas",
+        "NIST Framework"
+      ],
+      "descricao": "Artigo de síntese do modelo NIST para identificação e proteção de infraestruturas críticas.",
+      "data_publicacao": "2018-04-16",
+      "idioma": "en-US",
+      "detalhes_especificos": {
+        "revista": "NIST Special Publication",
+        "doi": "10.6028/NIST.CSWP.04162018",
+        "volume": 1,
+        "paginas": "1-55"
+      },
+      "gestao": {
+        "data_ingresso": "2026-01-19",
+        "estado_conservacao": "excelente",
+        "nivel_acesso": "publico",
+        "hash_sha256": "7a8b9c0d1e2f3a4b5c6d7e8f9a0b1c2d3e4f5a6b7c8d9e0f1a2b3c4d5e6f7a8b"
+      },
+      "relacoes": [
+        {
+          "tipo": "cita",
+          "referencia_id": "DOC-0007"
+        }
+      ]
+    },
+    {
+      "id": "DOC-0011",
+      "tipo": "artigo",
+      "titulo": {
+        "texto": "Machine Learning for Cyber Security Intrusion Detection: Approaches and Datasets",
+        "lingua": "en"
+      },
+      "autores": [
+        "Anna L. Buczak",
+        "Erhan Guven"
+      ],
+      "assuntos": [
+        "Intrusion Detection",
+        "Machine Learning"
+      ],
+      "descricao": "Survey exaustivo sobre algoritmos de machine learning aplicados a sistemas de deteção de intrusão.",
+      "data_publicacao": "2016-05-20",
+      "idioma": "en-US",
+      "detalhes_especificos": {
+        "revista": "IEEE Communications Surveys & Tutorials",
+        "doi": "10.1109/COMST.2015.2494502",
+        "volume": 18,
+        "paginas": "1153-1176"
+      },
+      "gestao": {
+        "data_ingresso": "2026-01-20",
+        "estado_conservacao": "excelente",
+        "nivel_acesso": "publico",
+        "hash_sha256": "8b9c0d1e2f3a4b5c6d7e8f9a0b1c2d3e4f5a6b7c8d9e0f1a2b3c4d5e6f7a8b9c"
+      },
+      "relacoes": [
+        {
+          "tipo": "suporta",
+          "referencia_id": "DOC-0017"
+        }
+      ]
+    },
+    {
+      "id": "DOC-0012",
+      "tipo": "artigo",
+      "titulo": {
+        "texto": "Phishing Detection Using Machine Learning: A Survey",
+        "lingua": "en"
+      },
+      "autores": [
+        "B. B. Gupta",
+        "A. Tewari",
+        "A. K. Jain",
+        "D. P. Agrawal"
+      ],
+      "assuntos": [
+        "Phishing",
+        "Segurança Web"
+      ],
+      "descricao": "Revisão de literatura sobre técnicas de deteção de páginas e mensagens de phishing.",
+      "data_publicacao": "2017-07-01",
+      "idioma": "en-US",
+      "detalhes_especificos": {
+        "revista": "IEEE Communications Surveys & Tutorials",
+        "doi": "10.1109/COMST.2017.2694464",
+        "volume": 19,
+        "paginas": "1737-1756"
+      },
+      "gestao": {
+        "data_ingresso": "2026-01-21",
+        "estado_conservacao": "excelente",
+        "nivel_acesso": "publico",
+        "hash_sha256": "9c0d1e2f3a4b5c6d7e8f9a0b1c2d3e4f5a6b7c8d9e0f1a2b3c4d5e6f7a8b9c0d"
+      },
+      "relacoes": [
+        {
+          "tipo": "cita",
+          "referencia_id": "DOC-0005"
+        }
+      ]
+    },
+    {
+      "id": "DOC-0013",
+      "tipo": "tese",
+      "titulo": {
+        "texto": "Análise Forense de Dispositivos Móveis Android",
+        "lingua": "pt"
+      },
+      "autores": [
+        "Diogo Filipe da Silva Gonçalves"
+      ],
+      "assuntos": [
+        "Forense Digital",
+        "Android Security"
+      ],
+      "descricao": "Dissertação de mestrado focada na extração e validação de evidências em dispositivos móveis.",
+      "data_publicacao": "2019-11-15",
+      "idioma": "pt-PT",
+      "detalhes_especificos": {
+        "grau": "Mestrado",
+        "instituicao": "Instituto Superior Técnico - Universidade de Lisboa",
+        "orientador": "Carlos Ribeiro"
+      },
+      "gestao": {
+        "data_ingresso": "2026-01-22",
+        "estado_conservacao": "bom",
+        "nivel_acesso": "publico",
+        "hash_sha256": "0d1e2f3a4b5c6d7e8f9a0b1c2d3e4f5a6b7c8d9e0f1a2b3c4d5e6f7a8b9c0d1e"
+      },
+      "relacoes": [
+        {
+          "tipo": "fundamenta",
+          "referencia_id": "DOC-0006"
+        }
+      ]
+    },
+    {
+      "id": "DOC-0014",
+      "tipo": "tese",
+      "titulo": {
+        "texto": "Implementação de um Sistema de Deteção de Intrusões Baseado em Aprendizagem Automática",
+        "lingua": "pt"
+      },
+      "autores": [
+        "Tiago André dos Santos Rodrigues"
+      ],
+      "assuntos": [
+        "IDS",
+        "Aprendizagem Automática"
+      ],
+      "descricao": "Projeto de mestrado sobre desenvolvimento de um motor de deteção de intrusão em tempo real.",
+      "data_publicacao": "2020-10-28",
+      "idioma": "pt-PT",
+      "detalhes_especificos": {
+        "grau": "Mestrado",
+        "instituicao": "Universidade do Minho",
+        "orientador": "Alexandre Santos"
+      },
+      "gestao": {
+        "data_ingresso": "2026-01-23",
+        "estado_conservacao": "bom",
+        "nivel_acesso": "publico",
+        "hash_sha256": "1e2f3a4b5c6d7e8f9a0b1c2d3e4f5a6b7c8d9e0f1a2b3c4d5e6f7a8b9c0d1e2f"
+      },
+      "relacoes": [
+        {
+          "tipo": "fundamenta",
+          "referencia_id": "DOC-0011"
+        }
+      ]
+    },
+    {
+      "id": "DOC-0015",
+      "tipo": "tese",
+      "titulo": {
+        "texto": "Arquitetura de Segurança Zero Trust para Ambientes Empresariais",
+        "lingua": "pt"
+      },
+      "autores": [
+        "Lucas Rafael de Oliveira Ribeiro"
+      ],
+      "assuntos": [
+        "Zero Trust",
+        "Segurança Empresarial"
+      ],
+      "descricao": "Dissertação de mestrado avaliando o modelo Zero Trust na prevenção de acessos indevidos.",
+      "data_publicacao": "2021-09-30",
+      "idioma": "pt-PT",
+      "detalhes_especificos": {
+        "grau": "Mestrado",
+        "instituicao": "Faculdade de Engenharia da Universidade do Porto",
+        "orientador": "Manuel Ricardo"
+      },
+      "gestao": {
+        "data_ingresso": "2026-01-24",
+        "estado_conservacao": "excelente",
+        "nivel_acesso": "publico",
+        "hash_sha256": "2f3a4b5c6d7e8f9a0b1c2d3e4f5a6b7c8d9e0f1a2b3c4d5e6f7a8b9c0d1e2f3a"
+      },
+      "relacoes": [
+        {
+          "tipo": "fundamenta",
+          "referencia_id": "DOC-0002"
+        }
+      ]
+    },
+    {
+      "id": "DOC-0016",
+      "tipo": "tese",
+      "titulo": {
+        "texto": "Framework de Avaliação de Risco de Cibersegurança em Pequenas e Médias Empresas",
+        "lingua": "pt"
+      },
+      "autores": [
+        "Sofia Alexandra Martins Coelho"
+      ],
+      "assuntos": [
+        "Avaliação de Risco",
+        "PMEs"
+      ],
+      "descricao": "Dissertação sobre metodologias simplificadas de análise de risco cibernético para PMEs.",
+      "data_publicacao": "2022-12-10",
+      "idioma": "pt-PT",
+      "detalhes_especificos": {
+        "grau": "Mestrado",
+        "instituicao": "Universidade de Aveiro",
+        "orientador": "Diogo Gomes"
+      },
+      "gestao": {
+        "data_ingresso": "2026-01-25",
+        "estado_conservacao": "excelente",
+        "nivel_acesso": "publico",
+        "hash_sha256": "3a4b5c6d7e8f9a0b1c2d3e4f5a6b7c8d9e0f1a2b3c4d5e6f7a8b9c0d1e2f3a4b"
+      },
+      "relacoes": [
+        {
+          "tipo": "fundamenta",
+          "referencia_id": "DOC-0007"
+        }
+      ]
+    },
+    {
+      "id": "DOC-0017",
+      "tipo": "multimedia",
+      "titulo": {
+        "texto": "NSL-KDD Dataset for Network Intrusion Detection",
+        "lingua": "en"
+      },
+      "autores": [
+        "Canadian Institute for Cybersecurity"
+      ],
+      "assuntos": [
+        "Dataset",
+        "Intrusion Detection"
+      ],
+      "descricao": "Conjunto de dados de referência internacional para treino e teste de motores de deteção de intrusão.",
+      "data_publicacao": "2009-06-01",
+      "idioma": "en-US",
+      "detalhes_especificos": {
+        "formato_ficheiro": "CSV/ARFF",
+        "tamanho_mb": 350.0,
+        "url_download": "https://www.unb.ca/cic/datasets/nsl.html"
+      },
+      "gestao": {
+        "data_ingresso": "2026-01-26",
+        "estado_conservacao": "excelente",
+        "nivel_acesso": "publico",
+        "hash_sha256": "4b5c6d7e8f9a0b1c2d3e4f5a6b7c8d9e0f1a2b3c4d5e6f7a8b9c0d1e2f3a4b5c"
+      },
+      "relacoes": [
+        {
+          "tipo": "suporta",
+          "referencia_id": "DOC-0011"
+        }
+      ]
+    },
+    {
+      "id": "DOC-0018",
+      "tipo": "multimedia",
+      "titulo": {
+        "texto": "CIC-IDS2017 Dataset: Intrusion Detection Evaluation Dataset",
+        "lingua": "en"
+      },
+      "autores": [
+        "Canadian Institute for Cybersecurity"
+      ],
+      "assuntos": [
+        "Dataset",
+        "PCAP"
+      ],
+      "descricao": "Dataset contendo tráfego real de rede e simulações de ataques de DDoS e Brute Force em PCAP.",
+      "data_publicacao": "2017-07-15",
+      "idioma": "en-US",
+      "detalhes_especificos": {
+        "formato_ficheiro": "ZIP/PCAP",
+        "tamanho_mb": 5120.0,
+        "url_download": "https://www.unb.ca/cic/datasets/ids-2017.html"
+      },
+      "gestao": {
+        "data_ingresso": "2026-01-27",
+        "estado_conservacao": "excelente",
+        "nivel_acesso": "publico",
+        "hash_sha256": "5c6d7e8f9a0b1c2d3e4f5a6b7c8d9e0f1a2b3c4d5e6f7a8b9c0d1e2f3a4b5c6d"
+      },
+      "relacoes": [
+        {
+          "tipo": "suporta",
+          "referencia_id": "DOC-0014"
+        }
+      ]
+    },
+    {
+      "id": "DOC-0019",
+      "tipo": "multimedia",
+      "titulo": {
+        "texto": "ISO/IEC 27001:2022 Information Security Standard",
+        "lingua": "en"
+      },
+      "autores": [
+        "International Organization for Standardization"
+      ],
+      "assuntos": [
+        "Norma Técnica",
+        "SGSI"
+      ],
+      "descricao": "Norma internacional oficial especificando os requisitos para um Sistema de Gestão de Segurança da Informação.",
+      "data_publicacao": "2022-10-25",
+      "idioma": "en-US",
+      "detalhes_especificos": {
+        "formato_ficheiro": "PDF/Norma",
+        "tamanho_mb": 12.5,
+        "url_download": "https://www.iso.org/standard/27001"
+      },
+      "gestao": {
+        "data_ingresso": "2026-01-28",
+        "estado_conservacao": "excelente",
+        "nivel_acesso": "publico",
+        "hash_sha256": "6d7e8f9a0b1c2d3e4f5a6b7c8d9e0f1a2b3c4d5e6f7a8b9c0d1e2f3a4b5c6d7e"
+      },
+      "relacoes": [
+        {
+          "tipo": "suporta",
+          "referencia_id": "DOC-0007"
+        }
+      ]
+    },
+    {
+      "id": "DOC-0020",
+      "tipo": "multimedia",
+      "titulo": {
+        "texto": "ENISA Threat Landscape 2023",
+        "lingua": "en"
+      },
+      "autores": [
+        "European Union Agency for Cybersecurity"
+      ],
+      "assuntos": [
+        "Relatório Oficial",
+        "Ameaças Cibernéticas"
+      ],
+      "descricao": "Relatório oficial anual da ENISA mapeando as principais ameaças cibernéticas e vetores de ataque na Europa.",
+      "data_publicacao": "2023-11-01",
+      "idioma": "en-US",
+      "detalhes_especificos": {
+        "formato_ficheiro": "PDF/Relatório",
+        "tamanho_mb": 45.0,
+        "url_download": "https://www.enisa.europa.eu/publications/enisa-threat-landscape-2023"
+      },
+      "gestao": {
+        "data_ingresso": "2026-01-29",
+        "estado_conservacao": "excelente",
+        "nivel_acesso": "publico",
+        "hash_sha256": "7e8f9a0b1c2d3e4f5a6b7c8d9e0f1a2b3c4d5e6f7a8b9c0d1e2f3a4b5c6d7e8f"
+      },
+      "relacoes": [
+        {
+          "tipo": "suporta",
+          "referencia_id": "DOC-0008"
+        }
+      ]
+    }
+  ]
+}
