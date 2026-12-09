@@ -39,6 +39,9 @@ A nível dos namespaces, os mesmos servem para evitar conflitos de nomes quando 
 A nível dos critérios para escolher entre o XML e JSON são: verbosidade e leveza, uma vez que o XML possui alta verbosidade enquanto JSON é o oposto; em relação aos tipos de dados nativos, no XML os dados são tratados como texto, enquanto que o JSON suporta os diferentes tipos propostos, e, quanto a funcionalidades e contexto de uso, o XML oferece namespaces, atributos e marcação mista, enquanto que o JSON não oferece nada disto.
 
 **P8 -** A compressão sem perdas remove as redundâncias e permite a reconstrução do ficheiro exato até ao bit original (usada em texto, código e dados), já a compreesão com perdas elimina detalhes impercetíveis aos sentidos humanos, gerando uma reconstrução aproximada.
+Quanto à entropia, esta define o limite teórico mínimo de bits por símbolo. O comprimento médio do código de Huffman cumpre sempre a relação H <= L <= H +1, nunca ficando abaixo da entropia, ficando a menos de 1 bit acima dela, ou seja, quanto mais próximo a entropia estiver do comprimento médio, maior é a eficiência.
+A nível da codificação Run-Length Encoding, esta aumenta o tamanho dos dados sempre que a sequência apresenta poucas ou nenhumas repetições consecutivas, porque cada símbolo isolado passa a ser guardado como um par podendo chegar a duplicar o ficheiro no pior caso. Por isso é que acaba por ser muito eficaz em imagens simples com grandes áreas uniformes, mas tende a expandir fotografias de tom contínuo ou de texto comum. Para evitar este tipo de problema, recorre-se a variantes como a RLE seletiva ou outros símbolos, que aplicam a compressão apenas onde existem repetições vantajosas.
+
 
 
 **P9 -**
