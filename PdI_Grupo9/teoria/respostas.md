@@ -32,14 +32,13 @@ Ao nível da diferença entre a marcação estruturada e não estruturada, a est
 O mojibake acontece quando um texto é gravado numa codificação e lido noutra, sendo tipicamente gravado em UTF-8 e interpretado como ISO-8859-1, trocando os caracteres especiais.
 Para prevenir-se do Mojibake, deve-se garantir UTF-8 em toda a cadeia, sendo que para o HTML devemos declarar o seguinte: `<meta charset="UTF-8">`, já no XML incluir o <encoding="UTF-8"> na primeira linha `(<?xml version="1.0" encoding="UTF-8">)`. O JSON suporta unicode e utiliza UTF-8 por norma, exigindo consistência no servidor e na base de dados.
 
-**P7 -** Um XML bem formado cumpre apenas as regras sintáticas básicas (um único elemento raiz, tags bem fechadas e aninhadas, atributos entre aspas e caracteres especiais escapados como `&lt;`, `&amp;`, `&gt;`). O XML válido, além de bem formado, obedece às regras de um esquema (DTD ou XSD) quanto a elementos, tipos de dados, ordem e cardinalidade.
+**P7 -** Um XML bem formado cumpre apenas as regras sintáticas básicas (um único elemento raiz, tags bem fechadas e aninhadas, atributos entre aspas e caracteres especiais escapados). O XML válido, além de bem formado, obedece às regras de um esquema (DTD ou XSD) quanto a elementos, tipos de dados, ordem e cardinalidade.
 O XML foi criado para conseguir superar as limitações do DTD pelas seguintes razões:
-Tipificação de dados: o XSD permite definir 
+Tipificação de dados: o XSD permite definir tipos de dados rigorosos (como por exemplo, inteiros, booleanos, etc.); Integração com namespaces: O DTD possui suporte limitado a namespaces, já o XSD integra-se inteiramente com os mesmos; a nível da sintaxe em XML, o XSD é propriamente um documento XML, permitindo utilizar as mesmas ferramentas XML para o processar e validar; e o XSD possui maior controlo estrutural, oferecendo um controlo mais detalhado sobre a estrutura, cardinalidade, ordem dos elementos e restrições de conteúdo.
+A nível dos namespaces, os mesmos servem para evitar conflitos de nomes quando se combinam com documentos XML ou misturando vocabulários provenientes de diferentes fontes, associando elementos a URL únicos.
+A nível dos critérios para escolher entre o XML e JSON são: verbosidade e leveza, uma vez que o XML possui alta verbosidade enquanto JSON é o oposto; em relação aos tipos de dados nativos, no XML os dados são tratados como texto, enquanto que o JSON suporta os diferentes tipos propostos, e, quanto a funcionalidades e contexto de uso, o XML oferece namespaces, atributos e marcação mista, enquanto que o JSON não oferece nada disto.
 
-
-
-**P8 -**
-
+**P8 -** A compressão sem perdas remove as redundâncias e permite a reconstrução do ficheiro exato até ao bit original (usada em texto, código e dados), já a compreesão com perdas elimina detalhes impercetíveis aos sentidos humanos, gerando uma reconstrução aproximada.
 
 
 **P9 -**
