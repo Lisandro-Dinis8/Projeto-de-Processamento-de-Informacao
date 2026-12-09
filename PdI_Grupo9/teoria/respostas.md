@@ -24,19 +24,17 @@ O mapa conceptual foca em compreender relações complexas entre conceitos e ava
 A ontologia tem como ideia representar conhecimento de forma formal para maquinas, garantindo que os agentes de software usem um vocabulário inequívoco e consigam realizar relações lógicas. É composta por classes, indivíduos, propriedades, axiomas e restrições lógicas, tendo um rigor alto. O respetivo público seria para IA, Web Semântica e cenários de interoperabilidade entre os sistemas.
 O RDF é a base da Web Semântica, representando a informação através de uma forma específica para formato sujeito-predicado-objeto. O OWL é uma linguagem construída sobre o RDF para criar ricas ontologias, dando diferentes perfis de expressividade e decidibilidade, permitindo especificar restrições lógicas avançadas. O Dublin Core é um conjunto organizado e adotado de metadados descritivos, sendo útil para repositórios e bibliotecas digitais. O Schema.org é um vocabulário colaborativo usado para anotar páginas web com significado semântico através de tipos fixos. É consumido pelos motores de pesquisa para apresentar resultados ricos, melhorando a interpretação das páginas pelos crawlers.
 
-
 **P5 -** Os metadados são definidos como sobredados que permitem descrever, identificar, gerir e recuperar documentos e objetos. Dividem-se em três categorias principais: os metadados descritivos, sendo que estes descreve o conteúdo para análises de pesquisa. Incluem elementos como título, autor, resumo, palavras-chave e datas; os metadados estruturais explicam o funcionamento interno do documento e as suas relações com outros elementos. Os metadados administrativos servem para a gestão do ficheiro, abrangendo aspetos como direitos de autor, licenças, formatos, tamanho, software de criação, entre outros. 
 Quanto às funções das marcas, a estrutura define a organização lógica do documento, como títulos e capítulos, a forma ou apresentação define a forma de como controlamos o aspeto visual do texto, exemplo: negrito ou itálico, e a semântica acrescenta significado ao conteúdo marcado, identificando elementos específicos como autor, data ou local.
 Ao nível da diferença entre a marcação estruturada e não estruturada, a estruturada linguagens como por exemplo SGML, XML e HTML tem de seguir regras formais, permitindo verificar a validade dos documentos e asseguram a segurança no tratamento automático por sistemas. Já a marcação não estruturada é mais focada para documentação .md ou RTF, mais focada para a escrita humana, não garantindo uma interpretação uniforme por parte das máquinas.
 
+**P6 -** O ASCII trata-se de ser um padrão que utiliza 7 bits apenas para o alfabeto inglês, dígitos e pontuação, não suportando acentos. O ISO-8859-1 trata-se de ser uma extensão com suporte até 8 bits que consegue adicionar acentos europeus ocidentais, mas exclui alfabetos como grego, cirílico, árabe ou CJK. O Unicode trata-se ser um padrão universal que identifica cada símbolo do mundo através de um code point único. O UTF-8 é outro padrão que permite armazenar Unicode em 1 a 4 bytes, sendo com+atível com ASCII no primeiro byte, sendo eficiente para texto latino e sendo o padrão atual da Web e em APIs.
+O mojibake acontece quando um texto é gravado numa codificação e lido noutra, sendo tipicamente gravado em UTF-8 e interpretado como ISO-8859-1, trocando os caracteres especiais.
+Para prevenir-se do Mojibake, deve-se garantir UTF-8 em toda a cadeia, sendo que para o HTML devemos declarar o seguinte: `<meta charset="UTF-8">`, já no XML incluir o <encoding="UTF-8"> na primeira linha `(<?xml version="1.0" encoding="UTF-8">)`. O JSON suporta unicode e utiliza UTF-8 por norma, exigindo consistência no servidor e na base de dados.
 
-
-
-**P6 -**
-
-
-
-**P7 -**
+**P7 -** Um XML bem formado cumpre apenas as regras sintáticas básicas (um único elemento raiz, tags bem fechadas e aninhadas, atributos entre aspas e caracteres especiais escapados como `&lt;`, `&amp;`, `&gt;`). O XML válido, além de bem formado, obedece às regras de um esquema (DTD ou XSD) quanto a elementos, tipos de dados, ordem e cardinalidade.
+O XML foi criado para conseguir superar as limitações do DTD pelas seguintes razões:
+Tipificação de dados: o XSD permite definir 
 
 
 
