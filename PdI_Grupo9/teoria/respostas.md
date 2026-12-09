@@ -14,8 +14,9 @@ A nível de ambiguidade a linguagem natural é elevada e produtiva ao comunicar 
 Quanto à expressividade a linguagem natural é alta, enquanto que a formal é apenas alta no domínio formal e baixa fora dele, em que neste caso usaria a linguagem formal para o caso da BiblioPi, para o caso das diversas 
 Quanto à interpretabilidade por máquina, a natural está com probabilidade de falha, enquanto que a estruturada faria uma análise automática de um documento, segundo diversas regras, o que faria com que usasse este na Bibliopi.
 Por fim, a validação, a natural é dificil e subjetiva enquanto que a estruturada usa diversas formas para conseguir validar, o que faria com que usasse esta para o caso.
-(FALTA CENAS)
-**P3 -** 
+
+**P3 -** Quanto à ambiguidade, esta surge quando uma expressão admite mais do que uma interpretação válida, ou seja, caso seja lexical, uma palavra pode ter vários sentidos (Ex: Eu vi um banco à beira do parque. Em que banco pode ser o de sentar, ou o banco de levantar dinheiro); ou sintática em que a estrutura gramatical permite várias leituras (Ex: O meu professor avaliou o projeto do Henrique com atraso, em que pode ser considerada avaliação tardia ou por causa do projeto ser entregue tarde); quanto à semântica, em que o significado global oscila por problemas de referência/anáfora ou escopo. Ex: "O Henrique avisou ao Fernando que ele precisaria de atualizar a palavra-passe", em que ele pode ser considerado como Henrique ou Fernando; e, por fim, a pragmática, em que esta depende do contexto e da interação do falante (contendo ironia, indiretas, sarcasmos, entre outros). (Ex: "Estou com calor", podendo inferir ao facto de ser literal ou ser um pedido direto para ligar o ar condicionado).
+Para a desambiguação do Sentido das Palavras, (WSD), esta identifica qual o sentido exato de uma palavra num dado contexto através de duas abordagens: por contexto local, em que analisaria as palavras vizinhas do termo ambíguo. Em "Levantei dinheiro no banco", considerando o levantamento como instituição financeira, agora com o exemplo "Sentei-me no parque, no banco junto ao lago", estamos a falar do assento; e relativamente aos recursos como o WordNet, sendo que este funciona como um dicionário estruturado que organiza palavras por sentidos e relações semânticas (sinónimos, relações, etc). O sistema consulta esses sentidos e cruza-os com o contexto da frase para escolher o contexto
 
 
 
@@ -24,32 +25,32 @@ O mapa conceptual foca em compreender relações complexas entre conceitos e ava
 A ontologia tem como ideia representar conhecimento de forma formal para maquinas, garantindo que os agentes de software usem um vocabulário inequívoco e consigam realizar relações lógicas. É composta por classes, indivíduos, propriedades, axiomas e restrições lógicas, tendo um rigor alto. O respetivo público seria para IA, Web Semântica e cenários de interoperabilidade entre os sistemas.
 O RDF é a base da Web Semântica, representando a informação através de uma forma específica para formato sujeito-predicado-objeto. O OWL é uma linguagem construída sobre o RDF para criar ricas ontologias, dando diferentes perfis de expressividade e decidibilidade, permitindo especificar restrições lógicas avançadas. O Dublin Core é um conjunto organizado e adotado de metadados descritivos, sendo útil para repositórios e bibliotecas digitais. O Schema.org é um vocabulário colaborativo usado para anotar páginas web com significado semântico através de tipos fixos. É consumido pelos motores de pesquisa para apresentar resultados ricos, melhorando a interpretação das páginas pelos crawlers.
 
-
 **P5 -** Os metadados são definidos como sobredados que permitem descrever, identificar, gerir e recuperar documentos e objetos. Dividem-se em três categorias principais: os metadados descritivos, sendo que estes descreve o conteúdo para análises de pesquisa. Incluem elementos como título, autor, resumo, palavras-chave e datas; os metadados estruturais explicam o funcionamento interno do documento e as suas relações com outros elementos. Os metadados administrativos servem para a gestão do ficheiro, abrangendo aspetos como direitos de autor, licenças, formatos, tamanho, software de criação, entre outros. 
 Quanto às funções das marcas, a estrutura define a organização lógica do documento, como títulos e capítulos, a forma ou apresentação define a forma de como controlamos o aspeto visual do texto, exemplo: negrito ou itálico, e a semântica acrescenta significado ao conteúdo marcado, identificando elementos específicos como autor, data ou local.
 Ao nível da diferença entre a marcação estruturada e não estruturada, a estruturada linguagens como por exemplo SGML, XML e HTML tem de seguir regras formais, permitindo verificar a validade dos documentos e asseguram a segurança no tratamento automático por sistemas. Já a marcação não estruturada é mais focada para documentação .md ou RTF, mais focada para a escrita humana, não garantindo uma interpretação uniforme por parte das máquinas.
 
+**P6 -** O ASCII trata-se de ser um padrão que utiliza 7 bits apenas para o alfabeto inglês, dígitos e pontuação, não suportando acentos. O ISO-8859-1 trata-se de ser uma extensão com suporte até 8 bits que consegue adicionar acentos europeus ocidentais, mas exclui alfabetos como grego, cirílico, árabe ou CJK. O Unicode trata-se ser um padrão universal que identifica cada símbolo do mundo através de um code point único. O UTF-8 é outro padrão que permite armazenar Unicode em 1 a 4 bytes, sendo com+atível com ASCII no primeiro byte, sendo eficiente para texto latino e sendo o padrão atual da Web e em APIs.
+O mojibake acontece quando um texto é gravado numa codificação e lido noutra, sendo tipicamente gravado em UTF-8 e interpretado como ISO-8859-1, trocando os caracteres especiais.
+Para prevenir-se do Mojibake, deve-se garantir UTF-8 em toda a cadeia, sendo que para o HTML devemos declarar o seguinte: `<meta charset="UTF-8">`, já no XML incluir o <encoding="UTF-8"> na primeira linha `(<?xml version="1.0" encoding="UTF-8">)`. O JSON suporta unicode e utiliza UTF-8 por norma, exigindo consistência no servidor e na base de dados.
 
+**P7 -** Um XML bem formado cumpre apenas as regras sintáticas básicas (um único elemento raiz, tags bem fechadas e aninhadas, atributos entre aspas e caracteres especiais escapados). O XML válido, além de bem formado, obedece às regras de um esquema (DTD ou XSD) quanto a elementos, tipos de dados, ordem e cardinalidade.
+O XML foi criado para conseguir superar as limitações do DTD pelas seguintes razões:
+Tipificação de dados: o XSD permite definir tipos de dados rigorosos (como por exemplo, inteiros, booleanos, etc.); Integração com namespaces: O DTD possui suporte limitado a namespaces, já o XSD integra-se inteiramente com os mesmos; a nível da sintaxe em XML, o XSD é propriamente um documento XML, permitindo utilizar as mesmas ferramentas XML para o processar e validar; e o XSD possui maior controlo estrutural, oferecendo um controlo mais detalhado sobre a estrutura, cardinalidade, ordem dos elementos e restrições de conteúdo.
+A nível dos namespaces, os mesmos servem para evitar conflitos de nomes quando se combinam com documentos XML ou misturando vocabulários provenientes de diferentes fontes, associando elementos a URL únicos.
+A nível dos critérios para escolher entre o XML e JSON são: verbosidade e leveza, uma vez que o XML possui alta verbosidade enquanto JSON é o oposto; em relação aos tipos de dados nativos, no XML os dados são tratados como texto, enquanto que o JSON suporta os diferentes tipos propostos, e, quanto a funcionalidades e contexto de uso, o XML oferece namespaces, atributos e marcação mista, enquanto que o JSON não oferece nada disto.
 
+**P8 -** A compressão sem perdas remove as redundâncias e permite a reconstrução do ficheiro exato até ao bit original (usada em texto, código e dados), já a compreesão com perdas elimina detalhes impercetíveis aos sentidos humanos, gerando uma reconstrução aproximada.
+Quanto à entropia, esta define o limite teórico mínimo de bits por símbolo. O comprimento médio do código de Huffman cumpre sempre a relação H <= L <= H +1, nunca ficando abaixo da entropia, ficando a menos de 1 bit acima dela, ou seja, quanto mais próximo a entropia estiver do comprimento médio, maior é a eficiência.
+A nível da codificação Run-Length Encoding, esta aumenta o tamanho dos dados sempre que a sequência apresenta poucas ou nenhumas repetições consecutivas, porque cada símbolo isolado passa a ser guardado como um par podendo chegar a duplicar o ficheiro no pior caso. Por isso é que acaba por ser muito eficaz em imagens simples com grandes áreas uniformes, mas tende a expandir fotografias de tom contínuo ou de texto comum. Para evitar este tipo de problema, recorre-se a variantes como a RLE seletiva ou outros símbolos, que aplicam a compressão apenas onde existem repetições vantajosas.
 
-**P6 -**
+**P9 -** A nível da hierarquia da memória, os computadores organizam o armazenamento consoante no compromisso em que estes têm pela velocidade, capacidade e custo por gigabyte, ou sejam quanto mais rápido o acesso, maior será o custo e menor a capacidade.
+Do topo, encontram-se os registos do processador e as caches (memórias voláteis, ultrarrápidas e reduzidas), a RAM (espaço de trabalho temporário volátil) e, na base, os arquivos terciários como fitas magnéticas e clouds de grande capacidade e baixo custo.
+A RAID não substitui o backup, devido a esta por combinar com discos físicos para garantir a disponibilidade e a tolerância a diversas falhas de hardware. Contudo, não constitui backup, porque este replica imediatamente eliminações acidentais, corrupção lógica ou ataques de ransoware para todos os discos, não permitindo restaurar um estado anterior.
+A nível do modelo relacional da Base de Dados, este organiza os dados estruturados em tabelas com chaves, integridade referencial e consultas em SQL, dominando os sisstemas transacionais. Quanto ao modelo documental, este guarda os documentos (JSON, como por exemplo) em coleções com esquemas flexíveis, adequado a estruturas e atributos variáveis. Quanto à chave-valor, esta associa pares key -> value para acesso ultrarrápido, ideial para caches e sessões temporárias. Por fim, em grafo, que este modela nós e arestas com propriedades para relações complexas, como redes sociais, deteção de fraudes e knowledge graphs.
 
-
-
-**P7 -**
-
-
-
-**P8 -**
-
-
-
-**P9 -**
-
-
-
-**P10 -**
-
+**P10 -** Quanto aos modelos de recuperação da informação, o modelo booleano trata dos documentos como sendo conjuntos de termos, recorrendo a operadores lógicos (AND, OR, NOT). É um modelo simples e exato, mas não ordena por relevância. Já o modelo vetorial representa documentos e consultas como vetores, usando a similaridade do cosseno para calculo da proximidade e ordenar resultados por relevância, permitindo correspondência parcial. Por fim, o probabilistico, em que este estima a probabilidade de relevância, através de modelos como por exemplo o BM25, servindo de base aos motores de busca modernos.
+Nos registos de pesquisa e nos índices, o índice invertido, evitará percorrer toda a coleção a cada pesquisa ao mapear cada termo para a lista de documentos e respetivas posições onde ocorre. A sua construção envolve análise lexical do mesmo, permitindo cruzar listas rapidamente. A recuperação semântica vai além das palavras-chave literais para captar a intenção e o significando, recorrendo a ontologias, embeddings e pesquisa vetorial (ANN), enquanto que o RAG recupera passagens relevantes e fornece-as como contexto a um modelo de linguagem (LLM), reduzindo alucinações e ancorando as respostas nas fontes.
+A nível dos riscos de privacidade, dividimos estes em dois. Os registos de pesquisa, estes podem expor intenções sensíveis dos utilizadores, exigindo minimização da retenção, encriptando e controlando os acessos, e quanto aos índices, em que o RGPD aplicar-se-á também a índices e cópias derivadas, podendo apagar o documento original sem atualizar o índice, originando um erro clássico de conformidade.
 
 
 **P11 -**
