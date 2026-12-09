@@ -10,3 +10,5 @@ data,aluno_numero,tarefa,atividade,horas
 2026-12-01,2024103312,T4,Elaboração da árvore de Huffman,5.05
 2026-12-07,2024106047,T2,Finalização das regras do domínio,0.3
 2026-12-07,2024106047,T7,Finalização do catalogo,1.2
+2026-12-09,2024106047,T7,Finalização do portal HTML da plataforma,1
+2026-12-09,2024106047,T6,Elaboração do catalogo json e schema.json,1.2
