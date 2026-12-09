@@ -14,7 +14,7 @@ A nível de ambiguidade a linguagem natural é elevada e produtiva ao comunicar 
 Quanto à expressividade a linguagem natural é alta, enquanto que a formal é apenas alta no domínio formal e baixa fora dele, em que neste caso usaria a linguagem formal para o caso da BiblioPi, para o caso das diversas 
 Quanto à interpretabilidade por máquina, a natural está com probabilidade de falha, enquanto que a estruturada faria uma análise automática de um documento, segundo diversas regras, o que faria com que usasse este na Bibliopi.
 Por fim, a validação, a natural é dificil e subjetiva enquanto que a estruturada usa diversas formas para conseguir validar, o que faria com que usasse esta para o caso.
-(FALTA CENAS)
+
 **P3 -** 
 
 
@@ -42,9 +42,10 @@ A nível dos critérios para escolher entre o XML e JSON são: verbosidade e lev
 Quanto à entropia, esta define o limite teórico mínimo de bits por símbolo. O comprimento médio do código de Huffman cumpre sempre a relação H <= L <= H +1, nunca ficando abaixo da entropia, ficando a menos de 1 bit acima dela, ou seja, quanto mais próximo a entropia estiver do comprimento médio, maior é a eficiência.
 A nível da codificação Run-Length Encoding, esta aumenta o tamanho dos dados sempre que a sequência apresenta poucas ou nenhumas repetições consecutivas, porque cada símbolo isolado passa a ser guardado como um par podendo chegar a duplicar o ficheiro no pior caso. Por isso é que acaba por ser muito eficaz em imagens simples com grandes áreas uniformes, mas tende a expandir fotografias de tom contínuo ou de texto comum. Para evitar este tipo de problema, recorre-se a variantes como a RLE seletiva ou outros símbolos, que aplicam a compressão apenas onde existem repetições vantajosas.
 
-
-
-**P9 -**
+**P9 -** A nível da hierarquia da memória, os computadores organizam o armazenamento consoante no compromisso em que estes têm pela velocidade, capacidade e custo por gigabyte, ou sejam quanto mais rápido o acesso, maior será o custo e menor a capacidade.
+Do topo, encontram-se os registos do processador e as caches (memórias voláteis, ultrarrápidas e reduzidas), a RAM (espaço de trabalho temporário volátil) e, na base, os arquivos terciários como fitas magnéticas e clouds de grande capacidade e baixo custo.
+A RAID não substitui o backup, devido a esta por combinar com discos físicos para garantir a disponibilidade e a tolerância a diversas falhas de hardware. Contudo, não constitui backup, porque este replica imediatamente eliminações acidentais, corrupção lógica ou ataques de ransoware para todos os discos, não permitindo restaurar um estado anterior.
+A nível do modelo relacional da Base de Dados, este organiza os dados estruturados em tabelas com chaves, integridade referencial e consultas em SQL, dominando os sisstemas transacionais. Quanto ao modelo documental, este guarda os documentos (JSON, como por exemplo) em coleções com esquemas flexíveis, adequado a estruturas e atributos variáveis. Quanto à chave-valor, esta associa pares key -> value para acesso ultrarrápido, ideial para caches e sessões temporárias. Por fim, em grafo, que este modela nós e arestas com propriedades para relações complexas, como redes sociais, deteção de fraudes e knowledge graphs.
 
 
 
