@@ -4,7 +4,7 @@ Este README descreve os ficheiros entregues no projeto BiblioPI e explica como p
 
 ## 1. Identificação
 
-| Informação         |                                                       |
+| Dados              | Respetiva descrição                                   |
 | ------------------ | ----------------------------------------------------- |
 | Unidade curricular | Processamento de Informação                           |
 | Curso              | Licenciatura em Engenharia Informática                |
@@ -166,34 +166,31 @@ As indicações abaixo ajudam a encontrar os principais ficheiros e perceber o r
 | Responder à parte teórica                                                                                                       | 2024103312  | Carlos Azevedo   | CONCLUÍDO |
 | Realização da T01 - Elaboração do Questionário para Google Forms                                                                | 2024103312  | Carlos Azevedo   | CONCLUÍDO |
 | Realização da T01 - inquerito_codebook.md                                                                                       |             | Lisandro Moreira | CONCLUÍDO |
-| Realização da T01 - inquerito_dados.csv                                                                                         |             | Lisandro Moreira |           |
-| Realização da T01 - analise_inquerito.xlsx                                                                                      |             | Lisandro Moreira |           |
-| Realização da T01 - Identificação e tratamento documentado de pelo menos 3 registos problemáticos                               |             | Lisandro Moreira |           |
-| Realização da T02 - Elaboração do ficheiro ambiguidade.md e respetivos tópicos de elaboração para resposta                      |             | Catarina Santos  |           |
-| Realização da T02 - Elaboração dos ficheiros regras.xml e regras.json, com respetivas estruturas e normas pedidas               |             | Catarina Santos  |           |
-| Realização da T03 - Elaboração dos ficheiros mapa_mental.jpg e mapa_concetual.jpg, respeitando as regras propostas no enunciado |             | Carlos Azevedo   |           |
-| Realização da T04 - Compressão sem perdas. Elaboração do ficheiro compressao.md e arvore_comum.xml e arvore_grupo.json          |             | Carlos Azevedo   |           |
-| Realização da T05 - Requisitos do XML                                                                                           |             |                  |           |
-| Realização da T05 - Requisitos do XSD                                                                                           |             |                  |           |
-| Realização da T05 - Testes e evidências                                                                                         |             |                  |           |
-| Realização da T06 - catalogo.json                                                                                               |             |                  |           |
-| Realização da T06 - catalogo.schema.json                                                                                        |             |                  |           |
-| Realização da T06 - testes                                                                                                      |             |                  |           |
-| Realização da T06 - equivalencia_xml_json.md                                                                                    |             |                  |           |
-| Realização da T06 - Catálogo.json                                                                                               |             |                  |           |
-| Realização da T06 - Catálogo.json                                                                                               |             |                  |           |
-| Realização da T06 - Catálogo.json                                                                                               |             |                  |           |
-|                                                                                                                                 |             |                  |           |
-|                                                                                                                                 |             |                  |           |
-|                                                                                                                                 |             |                  |           |
-|                                                                                                                                 |             |                  |           |
-|                                                                                                                                 |             |                  |           |
-|                                                                                                                                 |             |                  |           |
-|                                                                                                                                 |             |                  |           |
-|                                                                                                                                 |             |                  |           |
-|                                                                                                                                 |             |                  |           |
+| Realização da T01 - inquerito_dados.csv                                                                                         |             | Lisandro Moreira | CONCLUÍDO |
+| Realização da T01 - analise_inquerito.xlsx                                                                                      |             | Lisandro Moreira | CONCLUÍDO |
+| Realização da T01 - Identificação e tratamento documentado de pelo menos 3 registos problemáticos                               |             | Lisandro Moreira | CONCLUÍDO |
+| Realização da T02 - Elaboração do ficheiro ambiguidade.md e respetivos tópicos de elaboração para resposta                      |             | Catarina Santos  | CONCLUÍDO |
+| Realização da T02 - Elaboração dos ficheiros regras.xml e regras.json, com respetivas estruturas e normas pedidas               |             | Catarina Santos  | CONCLUÍDO |
+| Realização da T03 - Elaboração dos ficheiros mapa_mental.jpg e mapa_concetual.jpg, respeitando as regras propostas no enunciado |             | Carlos Azevedo   | CONCLUÍDO |
+| Realização da T04 - Compressão sem perdas. Elaboração do ficheiro compressao.md e arvore_comum.xml e arvore_grupo.json          |             | Carlos Azevedo   | CONCLUÍDO |
+| Realização da T05 - Requisitos do XML                                                                                           |             |                  | CONCLUÍDO |
+| Realização da T05 - Requisitos do XSD                                                                                           |             |                  | CONCLUÍDO |
+| Realização da T05 - Testes e evidências                                                                                         |             |                  | CONCLUÍDO |
+| Realização da T06 - catalogo.json                                                                                               |             |                  | CONCLUÍDO |
+| Realização da T06 - catalogo.schema.json                                                                                        |             |                  | CONCLUÍDO |
+| Realização da T06 - testes                                                                                                      |             |                  | CONCLUÍDO |
+| Realização da T06 - equivalencia_xml_json.md                                                                                    |             |                  | CONCLUÍDO |
+| Realização da T07 - Portal HTML: index.html                                                                                     |             |                  | CONCLUÍDO |
+| Realização da T07 - Portal HTML: catalogo.html                                                                                  |             |                  | CONCLUÍDO |
+| Realização da T07 - Portal HTML: requisicao.html                                                                                |             |                  | CONCLUÍDO |
+| Realização da T07 - As 3 páginas de detalhe na pasta respetiva                                                                  |             |                  | CONCLUÍDO |
+| Realização da T08 - Elaboração do ficheiro armazenamento.md, com respetivas ordens propostas no enunciado                       | 2024103312  | Carlos Azevedo   | CONCLUÍDO |
+| Realização da T08 - Elaboração do ficheiro plano_backup.json, respeitando o respetivo enunciado proposto                        | 2024103312  | Carlos Azevedo   | CONCLUÍDO |
+
 
 As horas por tarefa e elemento estão em `registo_horas.csv`.
+
+Atenção, que as horas não representam exatamente como demorou o tempo em relação às tarefas, uma vez que estas variaram dias e dias seguidos ou houve discrepâncias entre o tempo. 
 
 ## 5. Limitações conhecidas
 
