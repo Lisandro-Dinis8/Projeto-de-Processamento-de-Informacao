@@ -11,14 +11,20 @@ Para os ficheiros ativos do repositório recomendo o uso destes dois tipos de me
 
 E por fim, para os arquivos de longo prazo recomendaria uma combinação entre a Fita LTO e Glaciares Cloud, porque os documentos históricos ou raramente acedidos transitam para um armazenamento terciário, neste caso a fita LTO, uma vez que esta possui uma densidade elevada, baixo custo energético em repouso e a possibilidade de cópia offline) complementada por classes frias na cloud.
 
-**Comparação dos modelos de Cloud Storage:**
-- **Object Storage:** Endereça objetos por chave em buckets com metadados asssociados; é a melhor escolha na cloud para os ficheiros do BiblioPi e arquivo frio.
-- **Block Storage:** Liga volumes por blocos diretamente a máquinas virtuais; adequado se a base de dados correr na cloud.
-- **File Storage:** Oferece sistemas de ficheiros partilhados em rede.
+**Comparação dos modelos de** **Cloud Storage** **:**
 
-**Fundamentação pelos 6 critérios:**
-- Segurança: Encriptação em repouso e em trânsito, controlo rigoroso de acessos e classificação de sensibilidade (publico, interno, restrito, confidencial) alinhada com o catálogo.
-- Custo: Otimizado ao reservar NVMe/SSD
+- **Object Storage** **:** Endereça objetos por chave em _buckets_ com metadados associados; é a melhor escolha na _cloud_ para os ficheiros do BiblioPI e arquivo frio.
+- **Block Storage** **:** Liga volumes por blocos diretamente a máquinas virtuais; adequado se a base de dados correr na _cloud_.
+- **File Storage** **:** Oferece sistemas de ficheiros partilhados em rede.
+
+**Fundamentação pelos 6 critérios****:**
+
+1. **Segurança:** Encriptação em repouso e em trânsito, controlo rigoroso de acessos e classificação de sensibilidade (`publico`, `interno`, `restrito`, `confidencial`) alinhada com o catálogo.
+2. **Custo:** Otimizado ao reservar NVMe/SSD apenas para metadados/índices e mover grandes volumes e arquivo frio para HDD, fita LTO e políticas de ciclo de vida (_lifetimes_) na _cloud_, acautelando custos de _restore_ e rehidratação.
+3. **Acessibilidade:** Disponibilidade 24/7 para utilizadores autorizados localizarem e descarregarem documentos com baixa latência nos conteúdos ativos.
+4. **Durabilidade:** Fita LTO para retenção prolongada e _object storage_ com elevada durabilidade e verificação de integridade por _hash_ SHA-256.
+5. **Conformidade:** Cumprimento do RGPD para dados pessoais de utilizadores e respeito pelos prazos legais de arquivo e retenção.
+6. **Soberania:** Seleção de regiões _cloud_ dentro da União Europeia e manutenção de cópias locais em território nacional para evitar dependência total (_lock-in_) e garantir controlo jurisdicional.
 
 
 #### Nível de RAID e porque não substitui o backup
