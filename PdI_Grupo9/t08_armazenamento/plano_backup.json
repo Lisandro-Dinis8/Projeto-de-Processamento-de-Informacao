@@ -1,0 +1,91 @@
+{
+  "sistema": "BiblioPI",
+  "estrategia": "3-2-1-1-0",
+  "regra_3_2_1_1_0": {
+    "copias": {
+      "total": 3,
+      "detalhe": [
+        {
+          "numero": 1,
+          "papel": "Produção",
+          "descricao": "Servidor principal BiblioPI com NVMe/SSD em RAID 10 (base de dados) e RAID 5 (ficheiros)"
+        },
+        {
+          "numero": 2,
+          "papel": "Local",
+          "descricao": "NAS dedicado em HDD na rede interna"
+        },
+        {
+          "numero": 3,
+          "papel": "Externa e offline",
+          "descricao": "Cloud Object Storage com Object Lock e fita magnética LTO"
+        }
+      ]
+    },
+    "suportes_distintos": {
+      "total": 2,
+      "tipos": [
+        "Disco (NVMe/SSD/HDD, incluindo Cloud Object Storage)",
+        "Fita magnética LTO"
+      ]
+    },
+    "copia_off_site": {
+      "ativa": true,
+      "localizacao": "Datacenter Cloud na UE e cofre externo para fitas LTO (ambos fora das instalações do ISPGAYA)"
+    },
+    "copia_offline_imutavel": {
+      "ativa": true,
+      "mecanismo": "Fita LTO fisicamente desligada da rede (air-gapped) e bucket Cloud com imutabilidade (WORM/Object Lock) contra ransomware"
+    },
+    "testes_restauro": {
+      "meta_erros": 0,
+      "periodicidade": "Mensal (primeiro sábado de cada mês)",
+      "verificacao": "Automática, com hashes SHA-256",
+      "justificacao": "Um backup nunca testado é apenas uma hipótese de recuperação"
+    }
+  },
+  "tipos_de_backup": {
+    "completo": {
+      "descricao": "Copia todos os dados selecionados sem exceção; gravação lenta, restauro muito rápido (apenas 1 cópia)",
+      "retencao": {
+        "semanal": "5 semanas (necessário para suportar os diferenciais de 30 dias)",
+        "mensal": "12 meses",
+        "anual": "5 anos"
+      }
+    },
+    "diferencial": {
+      "descricao": "Copia todas as alterações desde o último backup completo; meio-termo em espaço e tempo, exigindo apenas o completo + último diferencial no restauro",
+      "retencao": "30 dias"
+    },
+    "incremental": {
+      "descricao": "Copia apenas as alterações desde o último backup (completo ou incremental); gravação muito rápida e espaço reduzido, restauro mais lento",
+      "retencao": "7 dias",
+      "aplicacao": "Opcional, apenas para a base de dados de alta frequência (fora do calendário semanal)"
+    }
+  },
+  "calendario_semanal": [
+    {
+      "dias": ["Domingo"],
+      "tipo": "Completo",
+      "hora": "02:00",
+      "destinos": ["NAS local", "Cloud off-site", "Fita LTO"]
+    },
+    {
+      "dias": [
+        "Segunda-feira",
+        "Terça-feira",
+        "Quarta-feira",
+        "Quinta-feira",
+        "Sexta-feira",
+        "Sábado"
+      ],
+      "tipo": "Diferencial",
+      "hora": "02:00",
+      "destinos": ["NAS local", "Cloud off-site"]
+    }
+  ],
+  "replicacao": {
+    "tipo_escolhido": "Assíncrona",
+    "justificacao": "A replicação assíncrona privilegia o desempenho e evita penalizar a latência das operações locais do BiblioPI durante a replicação geográfica para o repositório off-site na cloud. A replicação síncrona só se justificaria se fosse exigida perda de dados zero entre nós locais."
+  }
+}

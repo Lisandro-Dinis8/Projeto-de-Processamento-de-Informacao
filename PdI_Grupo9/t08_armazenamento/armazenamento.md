@@ -1,13 +1,24 @@
 Para esta parte do trabalho irei separar a minha proposta em cinco blocos essenciais:
 
 #### Arquitetura de armazenamento segundo a hierarquia de memória e os 6 critérios
-Para a realização desta parte, deve-se construir uma arquitetura que é híbrida em camadas, visto que nenhuma tecnologia isolada resolve tudo devido ao compromisso entre a velocidade, capacidade e custo por gigabyte. 
-Para a volatilidade, o que é mais recomendado é a memória RAM, visto que esta é adequada para o processamento de diversos pedidos, consultas de caches, sessões ativas, etc, tendo como vantagem um oferecimento de acesso ultrarrápido, mas com custo elevado por GB.
-A nível de metadados e bases de dados operacionais proponho o uso de dois. Para a BDD e índices de pesquisa, estes devem de residir em NVMe
-Para os ficheiros ativos do repositório (como por exemplo, acessar PDFs ou respetivas multimédias) recomendo o SSD para os os ativos mais acedidos ou o HDD/ Cloud Object Storage para grandes volumes estáticos a menor custo por GB.
-Por fim, para arquivos de longo prazo recomendo o uso da Fita Magnética LTO ou clouds glaciares, uma vez que possuem elevada capacidade, um custo financeiro mais rápido e uma leitura rara.
+Uma vez que iremos trabalhar com várias exigências neste repositório, proponho que exista uma arquitetura híbrida em camadas, alinhada com a hierarquia da memória e o compromisso entre a velocidade, capacidade e o custo por gigabyte.
 
-notas:
-Ao longo desta escolha, fundamenta cada camada face aos **6 critérios**: **segurança, custo, acessibilidade, durabilidade, conformidade (ex.: RGPD) e soberania dos dados**[8]. Nos tipos de _cloud_, distingue: **object storage** (objetos por chave em _buckets_, ideal para ficheiros do BiblioPI e arquivo), **block storage** (volumes ligados a máquinas virtuais, para bases de dados) e **file storage** (sistemas de ficheiros partilhados), sem esquecer os riscos da _cloud_ (_lock-in_, custos de _restore_/rehidratação, latência e soberania)[9].
+Para a camada volátil, uma vez que estamos a trabalhar com memórias para processamentos de pedidos, caches de consultas, entre outras, com foco em oferecer um acesso imediato, mas com custo elevado de GB proponho o uso da memória RAM.
+
+Para os metadados e Base de Dados Operacional, proponho o uso de duas memórias: o NVMe ou o SSD, visto que ambas as tecnologias são boas para isso. O NVMe possui uma interface PCIe otimizada para flash com baixa latência e o SSD garante respostas rápidas em operações transacionais de leitura e escrita.
+
+Para os ficheiros ativos do repositório recomendo o uso destes dois tipos de memórias: o SSD e o Cloud Object Storage. O SSD ficaria com os documentos mais acedidos, já a Cloud poderia ser util para as grandes quantidades de volumes estáticos (Ex: ficheiros multimédia).
+
+E por fim, para os arquivos de longo prazo recomendaria uma combinação entre a Fita LTO e Glaciares Cloud, porque os documentos históricos ou raramente acedidos transitam para um armazenamento terciário, neste caso a fita LTO, uma vez que esta possui uma densidade elevada, baixo custo energético em repouso e a possibilidade de cópia offline) complementada por classes frias na cloud.
+
+**Comparação dos modelos de Cloud Storage:**
+- **Object Storage:** Endereça objetos por chave em buckets com metadados asssociados; é a melhor escolha na cloud para os ficheiros do BiblioPi e arquivo frio.
+- **Block Storage:** Liga volumes por blocos diretamente a máquinas virtuais; adequado se a base de dados correr na cloud.
+- **File Storage:** Oferece sistemas de ficheiros partilhados em rede.
+
+**Fundamentação pelos 6 critérios:**
+- Segurança: Encriptação em repouso e em trânsito, controlo rigoroso de acessos e classificação de sensibilidade (publico, interno, restrito, confidencial) alinhada com o catálogo.
+- Custo: Otimizado ao reservar NVMe/SSD
+
 
 #### Nível de RAID e porque não substitui o backup
