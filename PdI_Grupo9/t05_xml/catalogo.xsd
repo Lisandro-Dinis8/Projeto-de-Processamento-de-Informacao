@@ -1,0 +1,214 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- 
+  REPOSITÓRIO DIGITAL BIBLIOPI - ESQUEMA PRINCIPAL DO CATÁLOGO (TAREFA T5)
+  Target Namespace: http://ispgaya.pt/pi/bibliopi
+-->
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema"
+           targetNamespace="http://ispgaya.pt/pi/bibliopi"
+           xmlns="http://ispgaya.pt/pi/bibliopi"
+           xmlns:dc="http://purl.org/dc/elements/1.1/"
+           xmlns:adm="http://ispgaya.pt/pi/bibliopi/adm"
+           elementFormDefault="qualified">
+
+    <!-- Importação dos esquemas dos namespaces secundários -->
+    <xs:import namespace="http://purl.org/dc/elements/1.1/" schemaLocation="./dc_subset.xsd"/>
+    <xs:import namespace="http://ispgaya.pt/pi/bibliopi/adm" schemaLocation="adm.xsd"/>
+
+    <!-- SIMPLE TYPES NOMEADOS -->
+
+    <!-- simpleType 1: ID do Documento (Pattern) -->
+    <xs:simpleType name="documentoIdType">
+        <xs:restriction base="xs:string">
+            <xs:pattern value="DOC-\d{4}"/>
+        </xs:restriction>
+    </xs:simpleType>
+
+    <!-- simpleType 2: ISBN-13 (Pattern e whiteSpace) -->
+    <xs:simpleType name="isbnType">
+        <xs:restriction base="xs:string">
+            <xs:whiteSpace value="collapse"/>
+            <xs:pattern value="978-\d{1,5}-\d{1,7}-\d{1,7}-\d{1}"/>
+        </xs:restriction>
+    </xs:simpleType>
+
+    <!-- simpleType 3: DOI (Pattern) -->
+    <xs:simpleType name="doiType">
+        <xs:restriction base="xs:string">
+            <xs:pattern value="10\.\d{4,9}/[-._;()/:A-Za-z0-9]+"/>
+        </xs:restriction>
+    </xs:simpleType>
+
+    <!-- simpleType 4: CDU (Pattern) -->
+    <xs:simpleType name="cduType">
+        <xs:restriction base="xs:string">
+            <xs:pattern value="\d{3}(\.\d+)?"/>
+        </xs:restriction>
+    </xs:simpleType>
+
+    <!-- simpleType 5: Número de Páginas (minInclusive e maxInclusive) -->
+    <xs:simpleType name="numPaginasType">
+        <xs:restriction base="xs:positiveInteger">
+            <xs:minInclusive value="1"/>
+            <xs:maxInclusive value="5000"/>
+        </xs:restriction>
+    </xs:simpleType>
+
+    <!-- simpleType 6: Editora (minLength e maxLength) -->
+    <xs:simpleType name="editoraType">
+        <xs:restriction base="xs:string">
+            <xs:minLength value="2"/>
+            <xs:maxLength value="100"/>
+        </xs:restriction>
+    </xs:simpleType>
+
+    <!-- simpleType 7: Tamanho em MB (totalDigits e fractionDigits) -->
+    <xs:simpleType name="tamanhoMBType">
+        <xs:restriction base="xs:decimal">
+            <xs:totalDigits value="7"/>
+            <xs:fractionDigits value="2"/>
+        </xs:restriction>
+    </xs:simpleType>
+
+    <!-- simpleType 8: Grau Académico (Enumeration) -->
+    <xs:simpleType name="grauType">
+        <xs:restriction base="xs:string">
+            <xs:enumeration value="Licenciatura"/>
+            <xs:enumeration value="Mestrado"/>
+            <xs:enumeration value="Doutoramento"/>
+        </xs:restriction>
+    </xs:simpleType>
+
+    <!-- simpleType 9: Tipo de Relação Cruzada (Enumeration) -->
+    <xs:simpleType name="tipoRelacaoType">
+        <xs:restriction base="xs:string">
+            <xs:enumeration value="complementa"/>
+            <xs:enumeration value="suporta"/>
+            <xs:enumeration value="fundamenta"/>
+            <xs:enumeration value="cita"/>
+        </xs:restriction>
+    </xs:simpleType>
+
+    <!-- simpleType 10: Tipo de Documento (Enumeration) -->
+    <xs:simpleType name="tipoDocEnum">
+        <xs:restriction base="xs:string">
+            <xs:enumeration value="livro"/>
+            <xs:enumeration value="artigo"/>
+            <xs:enumeration value="tese"/>
+            <xs:enumeration value="multimedia"/>
+        </xs:restriction>
+    </xs:simpleType>
+
+    <!-- Elemento auxiliar <termo> para conteúdo misto -->
+    <xs:element name="termo" type="xs:string"/>
+
+    <!-- Complex Types nomeados e reutilizados -->
+
+    <!-- complexType 1: Detalhes do Livro -->
+    <xs:complexType name="detalhesLivroType">
+        <xs:sequence>
+            <xs:element name="isbn" type="isbnType"/>
+            <xs:element name="editora" type="editoraType"/>
+            <xs:element name="numPaginas" type="numPaginasType"/>
+            <xs:element name="cdu" type="cduType" minOccurs="0"/>
+        </xs:sequence>
+    </xs:complexType>
+
+    <!-- complexType 2: Detalhes do Artigo -->
+    <xs:complexType name="detalhesArtigoType">
+        <xs:sequence>
+            <xs:element name="revista" type="xs:string"/>
+            <xs:element name="doi" type="doiType"/>
+            <xs:element name="volume" type="xs:positiveInteger" minOccurs="0"/>
+            <xs:element name="paginas" type="xs:string"/>
+        </xs:sequence>
+    </xs:complexType>
+
+    <!-- complexType 3: Detalhes da Tese -->
+    <xs:complexType name="detalhesTeseType">
+        <xs:sequence>
+            <xs:element name="grau" type="grauType"/>
+            <xs:element name="instituicao" type="xs:string"/>
+            <xs:element name="orientador" type="xs:string"/>
+        </xs:sequence>
+    </xs:complexType>
+
+    <!-- complexType 4: Detalhes Multimédia / Dataset -->
+    <xs:complexType name="detalhesMultimediaType">
+        <xs:sequence>
+            <xs:element name="formatoFicheiro" type="xs:string"/>
+            <xs:element name="tamanhoMB" type="tamanhoMBType"/>
+            <xs:element name="urlDownload" type="xs:anyURI"/>
+        </xs:sequence>
+    </xs:complexType>
+
+    <!-- complexType 5: Referência Cruzada (Atributo + Valor ID) -->
+    <xs:complexType name="relacaoRefType">
+        <xs:simpleContent>
+            <xs:extension base="documentoIdType">
+                <xs:attribute name="tipo" type="tipoRelacaoType" use="required"/>
+            </xs:extension>
+        </xs:simpleContent>
+    </xs:complexType>
+
+    <!-- complexType 6: Lista de Relações Cruzadas -->
+    <xs:complexType name="relacoesType">
+        <xs:sequence>
+            <xs:element name="relacaoRef" type="relacaoRefType" maxOccurs="unbounded"/>
+        </xs:sequence>
+    </xs:complexType>
+
+    <!-- complexType 7: Estrutura Geral do Documento -->
+    <xs:complexType name="documentoType">
+        <xs:sequence>
+            <!-- Metadados Descritivos (Dublin Core) -->
+            <xs:element ref="dc:title"/>
+            <xs:element ref="dc:creator" maxOccurs="unbounded"/>
+            <xs:element ref="dc:subject" maxOccurs="unbounded"/>
+            <xs:element ref="dc:description"/>
+            <xs:element ref="dc:date"/>
+            <xs:element ref="dc:language"/>
+
+            <!-- Bloco Específico por Tipo de Recurso (xs:choice) -->
+            <xs:choice>
+                <xs:element name="detalhesLivro" type="detalhesLivroType"/>
+                <xs:element name="detalhesArtigo" type="detalhesArtigoType"/>
+                <xs:element name="detalhesTese" type="detalhesTeseType"/>
+                <xs:element name="detalhesMultimedia" type="detalhesMultimediaType"/>
+            </xs:choice>
+
+            <!-- Metadado Administrativo -->
+            <xs:element ref="adm:gestao"/>
+
+            <!-- Ligações/Referências Cruzadas -->
+            <xs:element name="relacoes" type="relacoesType" minOccurs="0"/>
+        </xs:sequence>
+
+        <!-- Atributos do Documento (required, optional, default, fixed) -->
+        <xs:attribute name="id" type="documentoIdType" use="required"/>
+        <xs:attribute name="tipo" type="tipoDocEnum" use="required"/>
+        <xs:attribute name="estadoBiblio" type="xs:string" use="optional" default="disponivel"/>
+        <xs:attribute name="colecao" type="xs:string" use="optional" fixed="Geral"/>
+    </xs:complexType>
+
+    <!-- Elemento Raiz e Integridades (xs:key e xs:keyref) -->
+    <xs:element name="BiblioPI">
+        <xs:complexType>
+            <xs:sequence>
+                <xs:element name="documento" type="documentoType" maxOccurs="unbounded"/>
+            </xs:sequence>
+        </xs:complexType>
+
+        <!-- Chave Primária Única para o Atributo ID do Documento -->
+        <xs:key name="documentoKey">
+            <xs:selector xpath="documento"/>
+            <xs:field xpath="@id"/>
+        </xs:key>
+
+        <!-- Chave Estrangeira: As referências em <relacaoRef> devem existir nos IDs -->
+        <xs:keyref name="relacaoRefKeyRef" refer="documentoKey">
+            <xs:selector xpath="documento/relacoes/relacaoRef"/>
+            <xs:field xpath="."/>
+        </xs:keyref>
+    </xs:element>
+
+</xs:schema>
