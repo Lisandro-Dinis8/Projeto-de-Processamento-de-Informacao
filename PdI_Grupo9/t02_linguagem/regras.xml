@@ -1,85 +1,93 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<conjunto_regras versao="1.0" dominio="BiblioPI">
-    <regra id="r1" nome="Limite de empréstimos" tipo="restricao" ativa="true">
-        <descricao>Número máximo de documentos ou livros emprestados</descricao>
-        <condicao>
-            <parametro>emprestimos_ativos</parametro> 
-            <operador>&lt;=</operador>
-            <valor>3</valor>
-            <unidade>exemplares</unidade>
-            <parametro>dias_emprestimo</parametro>
-            <operador>&lt;=</operador>
-            <valor>30</valor>
-            <unidade>dias</unidade>
-        </condicao>
-        <acao>bloquear_emprestimo</acao>
-        <perfis_aplicáveis>
-            <perfil>aluno</perfil>
-            <perfil>funcionario</perfil>
-            <exception>
-                <perfil>professor</perfil>
-                <perfil>externo</perfil>
-            </exception>
-        </perfis_aplicáveis>
-    </regra>
+<RegrasBiblioPI xmlns="http://ispgaya.pt/pi/bibliopi"
+                xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
 
-    <regra id="r2" nome="Limite de renovação" tipo="restricao" ativa="true">
-        <descricao>Número máximo de renovações permitidas</descricao>
-        <condicao>
-            <parametro>renovacoes_ativas</parametro> 
-            <operador>&lt;=</operador>
-            <valor>2</valor>
-            <unidade>renovações</unidade>
-            <parametro>dias_renovacao</parametro>
-            <operador>&lt;=</operador>
-            <valor>15</valor>
-            <unidade>dias</unidade>
-        </condicao>
-        <acao>bloquear_renovacao</acao>
-        <perfis_aplicáveis>
-            <perfil>aluno</perfil>
-            <perfil>funcionario</perfil>
-            <exception>
-                <perfil>professor</perfil>
-                <perfil>externo</perfil>
-            </exception>
-        </perfis_aplicáveis>
-    </regra>
+    <metainformacao>
+        <schemaVersion>1.0.0</schemaVersion>
+        <dominio>BiblioPI</dominio>
+        <descricao>Regras de negócio de empréstimo, renovação, tolerância de atraso e sessão.</descricao>
+    </metainformacao>
 
-    <regra id="r3" nome="Tolerancia de atraso" tipo="restricao" ativa="true">
-        <descricao>Permite um período de tolerância para devolução de documentos</descricao>
-        <condicao>
-            <parametro>dias_atraso</parametro> 
-            <operador>&lt;=</operador>
-            <valor>5</valor>
-            <unidade>dias</unidade>
-            <parametro>multa_ativa</parametro>
-            <operador>=</operador>
-            <valor>0,30</valor>
-            <unidade>cêntimos/dia</unidade>
-        </condicao>
-        <acao>permitir_devolucao_com_atraso</acao>
-        <perfis_aplicáveis>
-            <perfil>aluno</perfil>
-            <perfil>professor</perfil>
-            <perfil>funcionario</perfil>
-            <perfil>externo</perfil>
-        </perfis_aplicáveis>
-    </regra>
-    <regra id="r4" nome="Sessão inativa" tipo="restricao" ativa="true">
-        <descricao>Limita o tempo de inatividade da sessão do usuário</descricao>
-        <condicao>
-            <parametro>tempo_inatividade</parametro> 
-            <operador>&gt;</operador>
-            <valor>15</valor>
-            <unidade>minutos</unidade>
-        </condicao>
-        <acao>encerrar_sessao</acao>
-        <perfis_aplicáveis>
-            <perfil>aluno</perfil>
-            <perfil>professor</perfil>
-            <perfil>funcionario</perfil>
-            <perfil>externo</perfil>
-        </perfis_aplicáveis>
-    </regra>
-</conjunto_regras>
+    <regras>
+        <!-- Regra 1: Limite de empréstimos -->
+        <regra id="R-0001">
+            <nome>Limite de empréstimos</nome>
+            <descricao>Número máximo de documentos ou livros emprestados e respetivo prazo.</descricao>
+            <condicoes>
+                <condicao parametro="emprestimos_ativos" operador="&lt;=" unidade="exemplares">3</condicao>
+                <condicao parametro="dias_emprestimo" operador="&lt;=" unidade="dias">30</condicao>
+            </condicoes>
+            <acao>Bloquear novos empréstimos até à devolução de pelo menos um exemplar ativo.</acao>
+            <perfisUtilizador>
+                <perfil>aluno</perfil>
+                <perfil>professor</perfil>
+                <perfil>funcionario</perfil>
+                <perfil>externo</perfil>
+            </perfisUtilizador>
+            <excecoes>
+                <excecao perfil="professor">Permite até 10 exemplares por 60 dias.</excecao>
+                <excecao perfil="externo">Apenas consulta presencial permitida.</excecao>
+            </excecoes>
+        </regra>
+
+        <!-- Regra 2: Limite de renovação -->
+        <regra id="R-0002">
+            <nome>Limite de renovação</nome>
+            <descricao>Número máximo de renovações permitidas e duração de cada extensão.</descricao>
+            <condicoes>
+                <condicao parametro="renovacoes_ativas" operador="&lt;=" unidade="renovacoes">2</condicao>
+                <condicao parametro="dias_renovacao" operador="&lt;=" unidade="dias">15</condicao>
+            </condicoes>
+            <acao>Impedir nova renovação e exigir a devolução do exemplar.</acao>
+            <perfisUtilizador>
+                <perfil>aluno</perfil>
+                <perfil>professor</perfil>
+                <perfil>funcionario</perfil>
+                <perfil>externo</perfil>
+            </perfisUtilizador>
+            <excecoes>
+                <excecao perfil="professor">Permite até 4 renovações de 30 dias.</excecao>
+                <excecao perfil="externo">Sem direito a renovação.</excecao>
+            </excecoes>
+        </regra>
+
+        <!-- Regra 3: Tolerância de atraso e penalidade -->
+        <regra id="R-0003">
+            <nome>Tolerância de atraso e penalidade</nome>
+            <descricao>Número máximo de dias de tolerância após o prazo antes da aplicação de multa diária.</descricao>
+            <condicoes>
+                <condicao parametro="dias_atraso" operador="&lt;=" unidade="dias">5</condicao>
+                <condicao parametro="multa_diaria" operador="==" unidade="euros/dia">0.30</condicao>
+            </condicoes>
+            <acao>Marcar empréstimo como em atraso e aplicar penalidade de 0,30 € por dia excedido.</acao>
+            <perfisUtilizador>
+                <perfil>aluno</perfil>
+                <perfil>professor</perfil>
+                <perfil>funcionario</perfil>
+                <perfil>externo</perfil>
+            </perfisUtilizador>
+            <excecoes>
+                <excecao perfil="professor">Isento de multa financeira; sujeito apenas a bloqueio temporário.</excecao>
+                <excecao perfil="externo">Não aplicável (sem empréstimo domiciliário).</excecao>
+            </excecoes>
+        </regra>
+
+        <!-- Regra 4: Sessão inativa -->
+        <regra id="R-0004">
+            <nome>Sessão inativa</nome>
+            <descricao>Tempo máximo de inatividade permitido antes do encerramento automático da sessão.</descricao>
+            <condicoes>
+                <condicao parametro="tempo_inatividade" operador="&lt;=" unidade="minutos">15</condicao>
+            </condicoes>
+            <acao>Terminar sessão automaticamente e exigir nova autenticação.</acao>
+            <perfisUtilizador>
+                <perfil>aluno</perfil>
+                <perfil>professor</perfil>
+                <perfil>funcionario</perfil>
+                <perfil>externo</perfil>
+            </perfisUtilizador>
+            <excecoes/>
+        </regra>
+    </regras>
+
+</RegrasBiblioPI>

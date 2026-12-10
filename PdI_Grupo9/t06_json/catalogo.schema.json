@@ -2,7 +2,7 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://ispgaya.pt/pi/bibliopi/catalogo.schema.json",
   "title": "Catálogo Digital BiblioPI",
-  "description": "Esquema de validação JSON (Draft 2020-12) para o catálogo digital BiblioPI do ISPGAYA.",
+  "description": "Esquema de validação JSON (Draft 2020-12) equivalente aos esquemas catalogo.xsd, adm.xsd e dc_subset.xsd.",
   "type": "object",
   "required": [
     "metainformacao",
@@ -26,12 +26,16 @@
   "$defs": {
     "IdDocumento": {
       "type": "string",
-      "description": "Identificador único do documento no formato DOC-XXXX.",
+      "description": "Equivalente a documentoIdType (DOC-\\d{4}).",
       "pattern": "^DOC-[0-9]{4}$"
+    },
+    "CodigoIdioma": {
+      "type": "string",
+      "description": "Equivalente a xs:language (BCP 47 / RFC 3066, ex: pt, en, pt-PT, en-US).",
+      "pattern": "^[a-zA-Z]{1,8}(-[a-zA-Z0-9]{1,8})*$"
     },
     "BlocoMetainformacao": {
       "type": "object",
-      "description": "Metainformação sobre a geração e governação do ficheiro JSON.",
       "required": [
         "schema_version",
         "gerado_em",
@@ -60,7 +64,6 @@
           "type": "string",
           "enum": [
             "publico",
-            "interno",
             "restrito",
             "confidencial"
           ]
@@ -69,7 +72,7 @@
     },
     "BlocoGestao": {
       "type": "object",
-      "description": "Dados administrativos e de preservação digital.",
+      "description": "Equivalente a adm:gestao (adm.xsd).",
       "required": [
         "data_ingresso",
         "estado_conservacao",
@@ -88,26 +91,26 @@
             "excelente",
             "bom",
             "razoavel",
-            "degradado"
+            "mau"
           ]
         },
         "nivel_acesso": {
           "type": "string",
           "enum": [
             "publico",
-            "reservado",
-            "restrito"
+            "restrito",
+            "confidencial"
           ]
         },
         "hash_sha256": {
           "type": "string",
-          "pattern": "^[a-f0-9]{64}$"
+          "pattern": "^[a-fA-F0-9]{64}$"
         }
       }
     },
     "RelacaoDocumento": {
       "type": "object",
-      "description": "Relação semântica com outro documento do catálogo.",
+      "description": "Equivalente a relacaoRefType.",
       "required": [
         "tipo",
         "referencia_id"
@@ -130,26 +133,27 @@
     },
     "DetalhesLivro": {
       "type": "object",
+      "description": "Equivalente a detalhesLivroType.",
       "required": [
         "isbn",
         "editora",
-        "num_paginas",
-        "cdu"
+        "num_paginas"
       ],
       "additionalProperties": false,
       "properties": {
         "isbn": {
           "type": "string",
-          "pattern": "^97[89]-[0-9]{1,5}-[0-9]{1,7}-[0-9]{1,7}-[0-9]$"
+          "pattern": "^978-[0-9]{1,5}-[0-9]{1,7}-[0-9]{1,7}-[0-9]{1}$"
         },
         "editora": {
           "type": "string",
-          "minLength": 1
+          "minLength": 2,
+          "maxLength": 100
         },
         "num_paginas": {
           "type": "integer",
           "minimum": 1,
-          "maximum": 10000
+          "maximum": 5000
         },
         "cdu": {
           "type": "string",
@@ -159,10 +163,10 @@
     },
     "DetalhesArtigo": {
       "type": "object",
+      "description": "Equivalente a detalhesArtigoType.",
       "required": [
         "revista",
         "doi",
-        "volume",
         "paginas"
       ],
       "additionalProperties": false,
@@ -187,6 +191,7 @@
     },
     "DetalhesTese": {
       "type": "object",
+      "description": "Equivalente a detalhesTeseType.",
       "required": [
         "grau",
         "instituicao",
@@ -214,6 +219,7 @@
     },
     "DetalhesMultimedia": {
       "type": "object",
+      "description": "Equivalente a detalhesMultimediaType.",
       "required": [
         "formato_ficheiro",
         "tamanho_mb",
@@ -227,7 +233,8 @@
         },
         "tamanho_mb": {
           "type": "number",
-          "exclusiveMinimum": 0
+          "exclusiveMinimum": 0,
+          "maximum": 99999.99
         },
         "url_download": {
           "type": "string",
@@ -237,6 +244,7 @@
     },
     "DocumentoBase": {
       "type": "object",
+      "description": "Equivalente a documentoType (campos comuns).",
       "required": [
         "id",
         "tipo",
@@ -247,8 +255,7 @@
         "data_publicacao",
         "idioma",
         "detalhes_especificos",
-        "gestao",
-        "relacoes"
+        "gestao"
       ],
       "properties": {
         "id": {
@@ -266,8 +273,7 @@
         "titulo": {
           "type": "object",
           "required": [
-            "texto",
-            "lingua"
+            "texto"
           ],
           "additionalProperties": false,
           "properties": {
@@ -276,13 +282,7 @@
               "minLength": 1
             },
             "lingua": {
-              "type": "string",
-              "enum": [
-                "pt",
-                "en",
-                "es",
-                "fr"
-              ]
+              "$ref": "#/$defs/CodigoIdioma"
             }
           }
         },
@@ -313,8 +313,7 @@
           "format": "date"
         },
         "idioma": {
-          "type": "string",
-          "pattern": "^[a-z]{2}-[A-Z]{2}$"
+          "$ref": "#/$defs/CodigoIdioma"
         },
         "detalhes_especificos": {
           "type": "object"
@@ -324,7 +323,7 @@
         },
         "relacoes": {
           "type": "array",
-          "minItems": 0,
+          "minItems": 1,
           "uniqueItems": true,
           "items": {
             "$ref": "#/$defs/RelacaoDocumento"

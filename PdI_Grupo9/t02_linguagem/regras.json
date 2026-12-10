@@ -1,76 +1,118 @@
 {
-    "$schema": "https://json-schema.org/draft/2020-12/schema",
-    "conjunto de regras": {
-        "versao": "1.0",
-        "dominio": "BiblioPI",
-        "regras":[
-            {
-                "id":"r1",
-                "nome":"Limite de empréstimos",
-                "descricao":"Número máximo de documentos ou livros emprestados",
-                "condicoes":[
-                    {
-                        "condicao":"Número máximo de empréstimos permitidos para cada utilizador",
-                        "parametro": "emprestimos_ativos",
-                        "operador1": "<=",
-                        "valor1":3,
-                        "unidade1":"exemplares",
-                        "parametros":"dias_emprestimo",
-                        "operador2": "<=",
-                        "valor2":30,
-                        "unidade2":"dias",
-                        "acao":"Se o utilizador exceder o limite de empréstimos, ele não poderá emprestar mais documentos ou livros até que devolva os itens emprestados.",
-                        "perfis": ["aluno", "professor", "funcionario", "externo"],
-                        "excecoes": ["professor", "externo"]
-
-                    }
-
-                ]
-            },
-            {
-                "id":"r2",
-                "nome":"Limite de renovação",
-                "descricao":"Número máximo de renovações permitidas para cada documento ou livro emprestado",
-                "parametro1":"renovacoes_ativas",
-                "operador1":"<=",
-                "valor1":2,
-                "unidade1":"renovações",
-                "parametro2":"dias_renovacao",
-                "operador2":"<=",
-                "valor2":15,
-                "unidade2":"dias",
-                "acao":"Se o utilizador exceder o limite de renovações, ele não poderá renovar o documento ou livro até que devolva o item emprestado.",
-                "perfis": ["aluno", "professor", "funcionario", "externo"],
-                "excecoes": ["professor", "externo"]
-            },
-            {
-                "id":"r3",
-                "nome":"Tolerância de atraso",
-                "descricao":"Número máximo de dias para a devolução de um documento ou livro emprestado antes de ser considerado em atraso",
-                "parametro1":"dias_atraso",
-                "operador1":"<=",
-                "valor1":5,
-                "unidade1":"dias",
-                "acao":"Se o utilizador não devolver o documento ou livro dentro do prazo de devolução, ele será considerado em atraso e estará sujeito à penalidade de 0.30 cêntimos por dia de atraso.",
-                "perfis": ["aluno", "professor", "funcionario", "externo"],
-                "excecoes": ["professor", "externo"],
-                "parametro2":"multa_ativa",
-                "operador2":"<=",
-                "valor2":0.30,
-                "unidade2":"cêntimos/dia"
-            },
-            {
-                "id":"r4",
-                "nome":"Sessão inativa",
-                "descricao":"Tempo máximo de inatividade permitido para uma sessão do utilizador antes de ser encerrada automaticamente",
-                "parametro":"tempo_inatividade",
-                "operador1":"<=",
-                "valor1":15,
-                "unidade1":"minutos",
-                "acao":"Se o utilizador permanecer inativo por mais de 15 minutos, a sessão será encerrada automaticamente e precisará de fazer login novamente para continuar a usar o sistema.",
-                "perfis": ["aluno", "professor", "funcionario", "externo"]
-            }   
-        ]
-
+  "metainformacao": {
+    "schema_version": "1.0.0",
+    "dominio": "BiblioPI",
+    "descricao": "Regras de negócio de empréstimo, renovação, tolerância de atraso e sessão."
+  },
+  "regras": [
+    {
+      "id": "R-0001",
+      "nome": "Limite de empréstimos",
+      "descricao": "Número máximo de documentos ou livros emprestados e respetivo prazo.",
+      "condicoes": [
+        {
+          "parametro": "emprestimos_ativos",
+          "operador": "<=",
+          "valor": 3,
+          "unidade": "exemplares"
+        },
+        {
+          "parametro": "dias_emprestimo",
+          "operador": "<=",
+          "valor": 30,
+          "unidade": "dias"
+        }
+      ],
+      "acao": "Bloquear novos empréstimos até à devolução de pelo menos um exemplar ativo.",
+      "perfis_utilizador": ["aluno", "professor", "funcionario", "externo"],
+      "excecoes": [
+        {
+          "perfil": "professor",
+          "motivo": "Permite até 10 exemplares por 60 dias."
+        },
+        {
+          "perfil": "externo",
+          "motivo": "Apenas consulta presencial permitida."
+        }
+      ]
+    },
+    {
+      "id": "R-0002",
+      "nome": "Limite de renovação",
+      "descricao": "Número máximo de renovações permitidas e duração de cada extensão.",
+      "condicoes": [
+        {
+          "parametro": "renovacoes_ativas",
+          "operador": "<=",
+          "valor": 2,
+          "unidade": "renovacoes"
+        },
+        {
+          "parametro": "dias_renovacao",
+          "operador": "<=",
+          "valor": 15,
+          "unidade": "dias"
+        }
+      ],
+      "acao": "Impedir nova renovação e exigir a devolução do exemplar.",
+      "perfis_utilizador": ["aluno", "professor", "funcionario", "externo"],
+      "excecoes": [
+        {
+          "perfil": "professor",
+          "motivo": "Permite até 4 renovações de 30 dias."
+        },
+        {
+          "perfil": "externo",
+          "motivo": "Sem direito a renovação."
+        }
+      ]
+    },
+    {
+      "id": "R-0003",
+      "nome": "Tolerância de atraso e penalidade",
+      "descricao": "Número máximo de dias de tolerância após o prazo antes da aplicação de multa diária.",
+      "condicoes": [
+        {
+          "parametro": "dias_atraso",
+          "operador": "<=",
+          "valor": 5,
+          "unidade": "dias"
+        },
+        {
+          "parametro": "multa_diaria",
+          "operador": "==",
+          "valor": 0.30,
+          "unidade": "euros/dia"
+        }
+      ],
+      "acao": "Marcar empréstimo como em atraso e aplicar penalidade de 0,30 € por dia excedido.",
+      "perfis_utilizador": ["aluno", "professor", "funcionario", "externo"],
+      "excecoes": [
+        {
+          "perfil": "professor",
+          "motivo": "Isento de multa financeira; sujeito apenas a bloqueio temporário."
+        },
+        {
+          "perfil": "externo",
+          "motivo": "Não aplicável (sem empréstimo domiciliário)."
+        }
+      ]
+    },
+    {
+      "id": "R-0004",
+      "nome": "Sessão inativa",
+      "descricao": "Tempo máximo de inatividade permitido antes do encerramento automático da sessão.",
+      "condicoes": [
+        {
+          "parametro": "tempo_inatividade",
+          "operador": "<=",
+          "valor": 15,
+          "unidade": "minutos"
+        }
+      ],
+      "acao": "Terminar sessão automaticamente e exigir nova autenticação.",
+      "perfis_utilizador": ["aluno", "professor", "funcionario", "externo"],
+      "excecoes": []
     }
+  ]
 }

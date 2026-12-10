@@ -1,0 +1,101 @@
+{
+  "metainformacao": {
+    "schema_version": "1.0.0",
+    "gerado_em": "2026-12-10T21:00:00Z",
+    "origem": "Catálogo Digital BiblioPI - ISPGAYA (T6)",
+    "confidencialidade": "publico"
+  },
+  "documentos": [
+    {
+      "id": "DOC-01",
+      "tipo": "livro",
+      "titulo": {
+        "texto": "Introdução à Cibersegurança",
+        "lingua": "pt"
+      },
+      "autores": [
+        "Mário Antunes",
+        "Mário Antunes"
+      ],
+      "assuntos": [
+        "Cibersegurança"
+      ],
+      "descricao": "Manual introdutório focado nos pilares de cibersegurança.",
+      "data_publicacao": "2018-13-01",
+      "idioma": "pt-PT",
+      "detalhes_especificos": {
+        "isbn": "978-972-722-861-4",
+        "editora": "FCA",
+        "num_paginas": "duzentos e cinquenta",
+        "cdu": "004.056"
+      },
+      "gestao": {
+        "data_ingresso": "2026-01-10",
+        "estado_conservacao": "bom",
+        "nivel_acesso": "publico",
+        "hash_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "relacoes": [],
+      "campo_extra_nao_permitido": "valor_teste"
+    },
+    {
+      "id": "DOC-0002",
+      "tipo": "revista",
+      "titulo": {
+        "texto": "Segurança em Redes Informáticas",
+        "lingua": "pt"
+      },
+      "autores": [
+        "André Zúquete"
+      ],
+      "assuntos": [
+        "Segurança em Redes"
+      ],
+      "descricao": "Abordagem aos conceitos de criptografia e arquitetura de redes.",
+      "data_publicacao": "2021-05-10",
+      "idioma": "pt-PT",
+      "detalhes_especificos": {
+        "isbn": "978-972-722-878-2",
+        "editora": "FCA",
+        "num_paginas": 420,
+        "cdu": "004.7"
+      },
+      "gestao": {
+        "data_ingresso": "2026-01-11",
+        "estado_conservacao": "excelente",
+        "nivel_acesso": "publico",
+        "hash_sha256": "1a2b3c4d5e6f7a8b9c0d1e2f3a4b5c6d7e8f9a0b1c2d3e4f5a6b7c8d9e0f1a2b"
+      },
+      "relacoes": []
+    },
+    {
+      "id": "DOC-0003",
+      "tipo": "livro",
+      "titulo": {
+        "texto": "Cibercriminalidade",
+        "lingua": "pt"
+      },
+      "autores": [
+        "Inês Sousa Guedes"
+      ],
+      "assuntos": [
+        "Cibercriminalidade"
+      ],
+      "descricao": "Estudo criminológico e jurídico sobre o cibercrime.",
+      "data_publicacao": "2021-11-20",
+      "idioma": "pt-PT",
+      "detalhes_especificos": {
+        "grau": "Mestrado",
+        "instituicao": "Universidade do Porto",
+        "orientador": "Carlos Ribeiro"
+      },
+      "gestao": {
+        "data_ingresso": "2026-01-12",
+        "estado_conservacao": "bom",
+        "nivel_acesso": "publico",
+        "hash_sha256": "8f4e2a1b9c3d5e7f6a0b9c8d7e6f5a4b3c2d1e0f9a8b7c6d5e4f3a2b1c0d9e8f"
+      },
+      "relacoes": []
+    }
+  ]
+}

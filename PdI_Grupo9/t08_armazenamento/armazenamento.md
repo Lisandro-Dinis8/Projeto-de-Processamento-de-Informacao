@@ -9,7 +9,7 @@ Para os metadados e Base de Dados Operacional, proponho o uso de duas memórias:
 
 Para os ficheiros ativos do repositório recomendo o uso destes dois tipos de memórias: o SSD e o Cloud Object Storage. O SSD ficaria com os documentos mais acedidos, já a Cloud poderia ser util para as grandes quantidades de volumes estáticos (Ex: ficheiros multimédia).
 
-E por fim, para os arquivos de longo prazo recomendaria uma combinação entre a Fita LTO e Glaciares Cloud, porque os documentos históricos ou raramente acedidos transitam para um armazenamento terciário, neste caso a fita LTO, uma vez que esta possui uma densidade elevada, baixo custo energético em repouso e a possibilidade de cópia offline) complementada por classes frias na cloud.
+E por fim, para os arquivos de longo prazo recomendaria uma combinação entre a Fita LTO e Glaciares Cloud, porque os documentos históricos ou raramente acedidos transitam para um armazenamento terciário, neste caso a fita LTO, uma vez que esta possui uma densidade elevada, baixo custo energético em repouso e a possibilidade de cópia offline complementada por classes frias na cloud.
 
 **Comparação dos modelos de** **Cloud Storage** **:**
 
