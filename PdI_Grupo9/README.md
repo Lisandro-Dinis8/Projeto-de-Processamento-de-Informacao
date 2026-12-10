@@ -4,15 +4,15 @@ Este README descreve os ficheiros entregues no projeto BiblioPI e explica como p
 
 ## 1. Identificação
 
-| Informação | |
-|---|---|
-| Unidade curricular | Processamento de Informação |
-| Curso | Licenciatura em Engenharia Informática |
-| Instituição | ISPGAYA |
-| Ano letivo | 2026/2027 |
-| Grupo | 9 |
-| Elementos | Carlos Azevedo<br>Catarina Santos<br>Lisandro Moreira |
-| Subtema | Cibersegurança |
+| Informação         |                                                       |
+| ------------------ | ----------------------------------------------------- |
+| Unidade curricular | Processamento de Informação                           |
+| Curso              | Licenciatura em Engenharia Informática                |
+| Instituição        | ISPGAYA                                               |
+| Ano letivo         | 2026/2027                                             |
+| Grupo              | 9                                                     |
+| Elementos          | Carlos Azevedo<br>Catarina Santos<br>Lisandro Moreira |
+| Subtema            | Cibersegurança                                        |
 
 ## 2. Estrutura do projeto
 
@@ -161,16 +161,33 @@ As indicações abaixo ajudam a encontrar os principais ficheiros e perceber o r
 
 ## 4. Distribuição do trabalho
 
-| Elemento | Nº de aluno | Tarefas | Estado |
-|---|---|---|---|
-| **[PREENCHER NOME 1]** | [PREENCHER] | [PREENCHER] | [PREENCHER] |
-| **[PREENCHER NOME 2]** | [PREENCHER] | [PREENCHER] | [PREENCHER] |
-| **[PREENCHER NOME 3]** | [PREENCHER] | [PREENCHER] | [PREENCHER] |
+| TAREFA                                                           | Nº de aluno | ELEMENTO         | Estado    |
+| ---------------------------------------------------------------- | ----------- | ---------------- | --------- |
+| Responder à parte teórica                                        | 2024103312  | Carlos Azevedo   | CONCLUÍDO |
+| Realização da T01 - Elaboração do Questionário para Google Forms | 2024103312  | Carlos Azevedo   | CONCLUÍDO |
+| Realização da T01 - inquerito_codebook.md                        |             | Lisandro Moreira | CONCLUÍDO |
+| Realização da T01 - inquerito_dados.csv                          |             | Lisandro Moreira |           |
+| Realização da T01 - analise_inquerito.xlsx                       |             | Lisandro Moreira |           |
+|                                                                  |             |                  |           |
+|                                                                  |             |                  |           |
+|                                                                  |             |                  |           |
+|                                                                  |             |                  |           |
+|                                                                  |             |                  |           |
+|                                                                  |             |                  |           |
+|                                                                  |             |                  |           |
+|                                                                  |             |                  |           |
+|                                                                  |             |                  |           |
+|                                                                  |             |                  |           |
+|                                                                  |             |                  |           |
+|                                                                  |             |                  |           |
+|                                                                  |             |                  |           |
+|                                                                  |             |                  |           |
+|                                                                  |             |                  |           |
 
 As horas por tarefa e elemento estão em `registo_horas.csv`.
 
 ## 5. Limitações conhecidas
 
-- [PREENCHER]
-- [PREENCHER]
-- [PREENCHER]
+- Dificuldades de preenchimento em certas partes do trabalho e respetivo entendimento do enunciado à primeira vista
+- Algumas dificuldades às limitações propostas, como por exemplo, a limitação do uso para as linguagens de uso com código XML.
+- Dificuldades de preenchimento para a parte teórica, principal em tentar responder às questões propostas com limite até 250 palavras. Quando queremos colocar mais informação, mas temos de ter cuidado ao uso da limitação das palavras.
