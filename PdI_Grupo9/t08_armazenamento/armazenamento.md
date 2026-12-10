@@ -1,0 +1,1 @@
+Relativamente à proposta de armazenamento, nesta parte do trabalho irei tentar em 
