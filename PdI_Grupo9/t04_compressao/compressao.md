@@ -117,7 +117,9 @@ Os códigos formam um código de prefixo: nenhum código é prefixo de outro, po
 |PSYB_DGLOTCEAI|
 |---|
 |31|
+Árvore De Huffman Finalizada:
 
+![Arvore](../evidencias/arvore_huffman.png)
 ### 2. Cadeia codificada
 
 1100100011111001110001111001101010111101101100100110111011111110101101000010011010010101110001000001111100010110
