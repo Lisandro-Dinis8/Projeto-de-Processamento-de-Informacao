@@ -1,36 +1,36 @@
 data,aluno_numero,tarefa,atividade,horas
-"2026-11-16,2024106047,T0,Introdução à elaboração da parte teórica e respetivamente ambiguidade,""2,3"""
-"2026-11-16,2024103312,T1,Elaboração do questionário para Google Forms,""1,5"""
+2026-11-16,2024106047,T0,Introdução à elaboração da parte teórica e respetivamente ambiguidade,2.3
+2026-11-16,2024103312,T1,Elaboração do questionário para Google Forms,1.5
 2026-11-16,2024104313,T1,Criação e respetiva elaboração do ficheiro inquerito_codebook.md,1
 2026-11-16,2024103312,T0,Continuação da elaboração das respostas para a parte teórica,1
 2026-11-23,2024104313,T1,Tratamento de auditória sobre os inquéritos respondidos,1
 2026-11-23,2024106047,T7,Introdução à elaboração do portal HTML da plataforma,3
-"2026-11-23,2024103312,T3,Introduyção à elaboração dos mapas concetuais e mentais,""2,5"""
+2026-11-23,2024103312,T3,Introduyção à elaboração dos mapas concetuais e mentais,2.5
 2026-11-23,2024104313,T1,Continuação da elaboração do tratamento de auditoria respetivo,1
 2026-11-23,2024104313,T1,Continuação da elaboração do inquerito_codebook.md,1
-"2026-11-30,2024103312,T3,Continuação da elaboração dos mapas mentais e concetuais,""1,5"""
-"2026-11-30,2024106047,T6,Elaboração da tarefa proposta 6: introdução à elaboração dos ficheiros pedidos no enunciado,""4,5"""
-"2026-11-30,2024106047,T5,Introdução à elaboração do catálogo XML,""1,5"""
-"2026-11-30,2024104313,T1,""Conclusão da T01, revisões finais"",1"
-"2026-11-30,2024106047,T2,""Continuação da elaboração da tarefa proposta 2: Continuação da elaboração da ambiguidade, e e introdução ao desenvolvimento das regras em xml e json"",1"
-"2026-11-30,2024104313,T5,Introdução à elaboração do catálogo XML em conjunto com a estudante nº 2024106047,""1,5"""
-"2026-11-30,2024103312,T0,Continuação da elaboração da parte teórica,""0,5"""
-"2026-12-01,2024103312,T4,""Elaboração da tarefa proposta 4: Cálculo da tabela de frequências, entropias e respetiva construção da árvore, juntamente com a cadeia final binária"",""3,5"""
-"2026-12-01,2024106047,T6,""Continuação da tarefa proposta 6: Continuação da elaboração dos ficheiros para a mesma, com ajuda do estudante nº2024104313"",""2,5"""
-"2026-12-01,2024104313,T6,""Continuação da tarefa proposta 6: Continuação da elaboração dos ficheiros para a mesma, com ajuda do estudante nº2024106047"",""2,5"""
+2026-11-30,2024103312,T3,Continuação da elaboração dos mapas mentais e concetuais,1.5
+2026-11-30,2024106047,T6,Elaboração da tarefa proposta 6: introdução à elaboração dos ficheiros pedidos no enunciado,4.5
+2026-11-30,2024106047,T5,Introdução à elaboração do catálogo XML,1.5
+2026-11-30,2024104313,T1,Conclusão da T01 e revisões finais,1
+2026-11-30,2024106047,T2,Continuação da elaboração da tarefa proposta 2: Continuação da elaboração da ambiguidade e introdução ao desenvolvimento das regras em xml e json,1
+2026-11-30,2024104313,T5,Introdução à elaboração do catálogo XML em conjunto com a estudante nº 2024106047,1.5
+2026-11-30,2024103312,T0,Continuação da elaboração da parte teórica,0.5
+2026-12-01,2024103312,T4,Elaboração da tarefa proposta 4: Cálculo da tabela de frequências entropias e respetiva construção da árvore juntamente com a cadeia final binária,3.5
+2026-12-01,2024106047,T6,Continuação da tarefa proposta 6: Continuação da elaboração dos ficheiros para a mesma com ajuda do estudante nº2024104313,2.5
+2026-12-01,2024104313,T6,Continuação da tarefa proposta 6: Continuação da elaboração dos ficheiros para a mesma com ajuda do estudante nº2024106047,2.5
 2026-12-07,2024103312,T3 ,Finalização dos mapas concetuais e mentais.,1
 2026-12-07,2024106047,T7,Finalização do catélogo XML com ajuda do estudante nº 2024104313,1
 2026-12-07,2024104313,T7,Finalização do catálogo XML com a ajuda do estudante nº 2024106047,1
-"2026-12-07,2024103312,T4,""Continuação da elaboração da tarefa proposta 4: Elaboração da respetiva documentação, e elaboração do respetivos ficheiros arvore_comum.xml e arvore_grupo.json"",4"
+2026-12-07,2024103312,T4,Continuação da elaboração da tarefa proposta 4: Elaboração da respetiva documentação e elaboração do respetivos ficheiros arvore_comum.xml e arvore_grupo.json,4
 2026-12-07,2024106047,T2,Conclusão da tarefa proposta 2: Finalização das regras do domínio,1
-"2026-12-09,2024103312,T0,Continuação da elaboração da parte teórica,""2,5"""
-"2026-12-09,2024103312,T8,""Introdução à elaboração da tarefa proposta 8: Elaboração do ficheiro armazenamento.md, em que incluiu-se a parte da Tabela comparativa e respetivo plano backup"",""5,5"""
-"2026-12-09,2024104313,T5,""Finalização da tarefa proposta 5, com respetiva revisão final"",""3,5"""
+2026-12-09,2024103312,T0,Continuação da elaboração da parte teórica,2.5
+2026-12-09,2024103312,T8,Introdução à elaboração da tarefa proposta 8: Elaboração do ficheiro armazenamento.md em que incluiu-se a parte da Tabela comparativa e respetivo plano backup,5.5
+2026-12-09,2024104313,T5,Finalização da tarefa proposta 5 com respetiva revisão final,3.5
 2026-12-09,2024106047,T6,Conclusão da elaboração da tarefa proposta 6: Realização dos testes,1
-"2026-12-09,2024106047,T7,Elaboração da tarefa proposta 7: Formulação dos ficheiros de detalhes para o catálogo respetivo,""1,3"""
-"2026-12-09,2024103312,T4,Revisões finais de documentação a nível de escrita e para os códigos em XML,""0,3"""
-"2026-12-10,2024103312,T0,Conclusão da elaboração da parte teórica. Respostas finais e respetiva revisão de escrita,""1,5"""
-"2026-12-10,2024104313,""T5, T6, T7"",Revisões finais para verificar que tudo fique direito. Feitas em conjunto com a estudante nº 2024106047 e o estudante nº 2024103312,""1,5"""
-"2026-12-10,2024103312,""T5, T6, T7"",Revisões finais para verificar que tudo fique direito. Feitas em conjunto com a estudante nº 2024106047 e o estudante nº 2024104313,""1,5"""
-"2026-12-10,2024106047,""T5, T6, T7"",Revisões finais para verificar que tudo fique direito. Feitas em conjunto com a estudante nº 2024103312 e o estudante nº 2024104313,""1,5"""
-"2026-12-11,""2024103312, 2024104313, 2024106047"",T0 a T8,Revisões finais de todo o trabalho em si. Futuras preparações e entendimentos respetivos sobre o mesmo,1"
+2026-12-09,2024106047,T7,Elaboração da tarefa proposta 7: Formulação dos ficheiros de detalhes para o catálogo respetivo,1.3
+2026-12-09,2024103312,T4,Revisões finais de documentação a nível de escrita e para os códigos em XML,0.3
+2026-12-10,2024103312,T0,Conclusão da elaboração da parte teórica. Respostas finais e respetiva revisão de escrita,1.5
+2026-12-10,2024104313,T5 T6 T7,Revisões finais para verificar que tudo fique direito. Feitas em conjunto com a estudante nº 2024106047 e o estudante nº 2024103312,1.5
+2026-12-10,2024103312,T5 T6 T7,Revisões finais para verificar que tudo fique direito. Feitas em conjunto com a estudante nº 2024106047 e o estudante nº 2024104313,1.5
+2026-12-10,2024106047,T5 T6 T7,Revisões finais para verificar que tudo fique direito. Feitas em conjunto com a estudante nº 2024103312 e o estudante nº 2024104313,1.5
+2026-12-11,2024103312 2024104313 2024106047,T0 a T8,Revisões finais de todo o trabalho em si. Futuras preparações e entendimentos respetivos sobre o mesmo,1
