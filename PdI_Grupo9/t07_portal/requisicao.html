@@ -3,11 +3,11 @@
     <head>
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <title>Catálogo de Livros - BiblioPI</title>
+        <title>Formulário de Requisição - BiblioPI</title>
     </head>
     <body>
-        <h1>Requisição de Livros</h1>
         <header>
+            <h1>Requisição de Livros</h1>
             <nav>
                 <ul>
                     <li><a href="index.html">Início</a></li>
@@ -17,60 +17,59 @@
             </nav>
         </header>
         <main>
-            <section>
-                <form action="/submeter" method="post">
-                    <fieldset>
-                        <legend>Dados do Requisitante</legend>
+            <form action="/submeter" method="post">
+                <fieldset>
+                    <legend>Dados do Requisitante</legend>
 
-                        <div>
-                            <label for="nome">Nome completo:</label>
-                            <input type="text" id="nome" name="nome" required><br><br>
-                        </div>
-                        <div>
-                            <label for="email">Email:</label>
-                            <input type="email" id="email" name="email" required><br><br>
-                        </div>
-                        <div>
-                            <label for="telemóvel" id="telemóvel">Telemóvel:</label>
-                            <input type="tel" id="telemóvel" name="telemóvel" required><br><br>
-                        </div>
-                        <div>
-                            <label for="morada">Morada:</label>
-                            <input type="text" id="morada" name="morada" required><br><br>
-                        </div>
-                        <div>
-                            <label for="perfil">Perfil de Utilizador:</label>
-                            <select id="perfil" name="perfil" required>
-                                <option value="">Selecione um perfil</option>
-                                <option value="aluno">Aluno</option>
-                                <option value="docente">Professor</option>
-                                <option value="funcionario">Funcionário/Não docente</option>
-                                <option value="investigador">Investigador</option>
-                                <option value="externo">Externo</option>
-                            </select><br><br>
-                        </div>
-                    </fieldset>
-                    <fieldset>
-                        <legend>Detalhes da Requisição</legend>
-                        <div class="form-group">
-                            <label for="livro">Livro:</label>
-                            <input type="text" id="livro" name="livro" required><br><br>
-                        </div>
-                        <div class="form-group">
-                            <label for="data_requisicao">Data de Requisição:</label>
-                            <input type="date" id="data_requisicao" name="data_requisicao" required><br><br>
-                        </div>
-                        <div>
-                            <input type="checkbox" id="rgpd" name="consentimento_rgpd" required><br>
-                            <label for="rgpd">Aceito a Política de Privacidade e autorizo o tratamento dos meus dados pessoais no âmbito deste pedido. (RGPD)</label><br><br>
-                        </div>
-                    </fieldset>
+                    <div>
+                        <label for="nome">Nome completo:</label>
+                        <input type="text" id="nome" name="nome" required><br><br>
+                    </div>
+                    <div>
+                        <label for="email">Email:</label>
+                        <input type="email" id="email" name="email" required><br><br>
+                    </div>
+                    <div>
+                        <label for="telemovel">Telemóvel:</label>
+                        <input type="tel" id="telemovel" name="telemovel" required><br><br>
+                    </div>
+                    <div>
+                        <label for="morada">Morada:</label>
+                        <input type="text" id="morada" name="morada" required><br><br>
+                    </div>
+                    <div>
+                        <label for="perfil">Perfil de Utilizador:</label>
+                        <select id="perfil" name="perfil" required>
+                            <option value="">Selecione um perfil</option>
+                            <option value="estudante">Aluno</option>
+                            <option value="docente">Professor</option>
+                            <option value="funcionario">Funcionário/Não docente</option>
+                            <option value="investigador">Investigador</option>
+                            <option value="externo">Externo</option>
+                        </select><br><br>
+                    </div>
+                </fieldset>
+                <fieldset>
+                    <legend>Detalhes da Requisição</legend>
+                    <div>
+                        <label for="livro">Livro:</label>
+                        <input type="text" id="livro" name="livro" required><br><br>
+                    </div>
+                    <div>
+                        <label for="data_requisicao">Data de Requisição:</label>
+                        <input type="date" id="data_requisicao" name="data_requisicao" required><br><br>
+                    </div>
+                    <div>
+                        <input type="checkbox" id="rgpd" name="consentimento_rgpd" required>
+                        <label for="rgpd">Aceito a Política de Privacidade e autorizo o tratamento dos meus dados pessoais no âmbito deste pedido. (RGPD)</label><br><br>
+                    </div>
+                </fieldset>
 
-                    <input type="submit" value="Enviar Requisição">
-                </form>
-            </section>
-            
+                <input type="submit" value="Enviar Requisição">
+            </form>
+        </main>    
         <footer>
             <p>© 2026 BiblioPI. Todos os direitos reservados.</p>
         </footer>
     </body>
+</html>
