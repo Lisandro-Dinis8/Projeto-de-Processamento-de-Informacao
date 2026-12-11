@@ -161,31 +161,31 @@ As indicações abaixo ajudam a encontrar os principais ficheiros e perceber o r
 
 ## 4. Distribuição do trabalho
 
-| TAREFA                                                                                                                          | Nº de aluno | ELEMENTO         | Estado    |
-| ------------------------------------------------------------------------------------------------------------------------------- | ----------- | ---------------- | --------- |
-| Responder à parte teórica                                                                                                       | 2024103312  | Carlos Azevedo   | CONCLUÍDO |
-| Realização da T01 - Elaboração do Questionário para Google Forms                                                                | 2024103312  | Carlos Azevedo   | CONCLUÍDO |
-| Realização da T01 - inquerito_codebook.md                                                                                       |             | Lisandro Moreira | CONCLUÍDO |
-| Realização da T01 - inquerito_dados.csv                                                                                         |             | Lisandro Moreira | CONCLUÍDO |
-| Realização da T01 - analise_inquerito.xlsx                                                                                      |             | Lisandro Moreira | CONCLUÍDO |
-| Realização da T01 - Identificação e tratamento documentado de pelo menos 3 registos problemáticos                               |             | Lisandro Moreira | CONCLUÍDO |
-| Realização da T02 - Elaboração do ficheiro ambiguidade.md e respetivos tópicos de elaboração para resposta                      |             | Catarina Santos  | CONCLUÍDO |
-| Realização da T02 - Elaboração dos ficheiros regras.xml e regras.json, com respetivas estruturas e normas pedidas               |             | Catarina Santos  | CONCLUÍDO |
-| Realização da T03 - Elaboração dos ficheiros mapa_mental.jpg e mapa_concetual.jpg, respeitando as regras propostas no enunciado |             | Carlos Azevedo   | CONCLUÍDO |
-| Realização da T04 - Compressão sem perdas. Elaboração do ficheiro compressao.md e arvore_comum.xml e arvore_grupo.json          |             | Carlos Azevedo   | CONCLUÍDO |
-| Realização da T05 - Requisitos do XML                                                                                           |             |                  | CONCLUÍDO |
-| Realização da T05 - Requisitos do XSD                                                                                           |             |                  | CONCLUÍDO |
-| Realização da T05 - Testes e evidências                                                                                         |             |                  | CONCLUÍDO |
-| Realização da T06 - catalogo.json                                                                                               |             |                  | CONCLUÍDO |
-| Realização da T06 - catalogo.schema.json                                                                                        |             |                  | CONCLUÍDO |
-| Realização da T06 - testes                                                                                                      |             |                  | CONCLUÍDO |
-| Realização da T06 - equivalencia_xml_json.md                                                                                    |             |                  | CONCLUÍDO |
-| Realização da T07 - Portal HTML: index.html                                                                                     |             |                  | CONCLUÍDO |
-| Realização da T07 - Portal HTML: catalogo.html                                                                                  |             |                  | CONCLUÍDO |
-| Realização da T07 - Portal HTML: requisicao.html                                                                                |             |                  | CONCLUÍDO |
-| Realização da T07 - As 3 páginas de detalhe na pasta respetiva                                                                  |             |                  | CONCLUÍDO |
-| Realização da T08 - Elaboração do ficheiro armazenamento.md, com respetivas ordens propostas no enunciado                       | 2024103312  | Carlos Azevedo   | CONCLUÍDO |
-| Realização da T08 - Elaboração do ficheiro plano_backup.json, respeitando o respetivo enunciado proposto                        | 2024103312  | Carlos Azevedo   | CONCLUÍDO |
+| TAREFA                                                                                                                          | Nº de aluno            | ELEMENTO                 | Estado    |
+| ------------------------------------------------------------------------------------------------------------------------------- | ---------------------- | ------------------------ | --------- |
+| Responder à parte teórica                                                                                                       | 2024103312             | Carlos Azevedo           | CONCLUÍDO |
+| Realização da T01 - Elaboração do Questionário para Google Forms                                                                | 2024103312             | Carlos Azevedo           | CONCLUÍDO |
+| Realização da T01 - inquerito_codebook.md                                                                                       | 2024104313             | Lisandro Moreira         | CONCLUÍDO |
+| Realização da T01 - inquerito_dados.csv                                                                                         | 2024104313             | Lisandro Moreira         | CONCLUÍDO |
+| Realização da T01 - analise_inquerito.xlsx                                                                                      | 2024104313             | Lisandro Moreira         | CONCLUÍDO |
+| Realização da T01 - Identificação e tratamento documentado de pelo menos 3 registos problemáticos                               | 2024104313             | Lisandro Moreira         | CONCLUÍDO |
+| Realização da T02 - Elaboração do ficheiro ambiguidade.md e respetivos tópicos de elaboração para resposta                      | 2024106047             | Catarina Santos          | CONCLUÍDO |
+| Realização da T02 - Elaboração dos ficheiros regras.xml e regras.json, com respetivas estruturas e normas pedidas               | 2024106047             | Catarina Santos          | CONCLUÍDO |
+| Realização da T03 - Elaboração dos ficheiros mapa_mental.jpg e mapa_concetual.jpg, respeitando as regras propostas no enunciado | 2024103312             | Carlos Azevedo           | CONCLUÍDO |
+| Realização da T04 - Compressão sem perdas. Elaboração do ficheiro compressao.md e arvore_comum.xml e arvore_grupo.json          | 2024103312             | Carlos Azevedo           | CONCLUÍDO |
+| Realização da T05 - Requisitos do XML                                                                                           | 2024104313, 2024106047 | Lisandro M., Catarina S. | CONCLUÍDO |
+| Realização da T05 - Requisitos do XSD                                                                                           | 2024104313, 2024106047 | Lisandro M., Catarina S. | CONCLUÍDO |
+| Realização da T05 - Testes e evidências                                                                                         | 2024104313, 2024106047 | Lisandro M., Catarina S. | CONCLUÍDO |
+| Realização da T06 - catalogo.json                                                                                               | 2024104313, 2024106047 | Lisandro M., Catarina S. | CONCLUÍDO |
+| Realização da T06 - catalogo.schema.json                                                                                        | 2024104313, 2024106047 | Lisandro M., Catarina S. | CONCLUÍDO |
+| Realização da T06 - testes                                                                                                      | 2024104313, 2024106047 | Lisandro M., Catarina S. | CONCLUÍDO |
+| Realização da T06 - equivalencia_xml_json.md                                                                                    | 2024104313, 2024106047 | Lisandro M., Catarina S. | CONCLUÍDO |
+| Realização da T07 - Portal HTML: index.html                                                                                     | 2024104313, 2024106047 | Lisandro M., Catarina S. | CONCLUÍDO |
+| Realização da T07 - Portal HTML: catalogo.html                                                                                  | 2024104313, 2024106047 | Lisandro M., Catarina S. | CONCLUÍDO |
+| Realização da T07 - Portal HTML: requisicao.html                                                                                | 2024104313, 2024106047 | Lisandro M., Catarina S. | CONCLUÍDO |
+| Realização da T07 - As 3 páginas de detalhe na pasta respetiva                                                                  | 2024104313, 2024106047 | Lisandro M., Catarina S. | CONCLUÍDO |
+| Realização da T08 - Elaboração do ficheiro armazenamento.md, com respetivas ordens propostas no enunciado                       | 2024103312             | Carlos Azevedo           | CONCLUÍDO |
+| Realização da T08 - Elaboração do ficheiro plano_backup.json, respeitando o respetivo enunciado proposto                        | 2024103312             | Carlos Azevedo           | CONCLUÍDO |
 
 
 As horas por tarefa e elemento estão em `registo_horas.csv`.
